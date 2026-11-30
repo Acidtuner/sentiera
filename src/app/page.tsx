@@ -27,7 +27,10 @@ export default function Home() {
 
       <section className="relative border-b border-hairline bg-white/80 py-12 overflow-hidden">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-slate-400 mb-6">{"// Trusted entities & infrastructure"}</p>
+          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-6">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span>Trusted entities</span>
+          </div>
           <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-6">
             {entities.map((entity) => (
               <img
@@ -75,7 +78,10 @@ export default function Home() {
         <TopographicDrift />
         <div className="pointer-events-none absolute inset-0 bg-slate-950/20" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-6xl px-6 lg:px-8">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-slate-300">Sentiera Ventures</p>
+          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-4">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span>Sentiera Ventures</span>
+          </div>
           <h2 className="mt-4 font-sans text-4xl sm:text-5xl font-bold tracking-tight-heading">We build the infrastructure of tomorrow.</h2>
           <p className="mt-4 max-w-2xl font-sans text-base text-slate-200">
             Sentiera does not only consult. We engineer proprietary platforms.

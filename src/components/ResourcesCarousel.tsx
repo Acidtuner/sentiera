@@ -38,7 +38,10 @@ export default function ResourcesCarousel() {
       <div className="relative z-10 mx-auto max-w-6xl px-6 lg:px-8">
         <div className="flex items-end justify-between gap-6">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-widest text-slate-400">{"// Resources"}</p>
+            <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+              <span>Resources</span>
+            </div>
             <h2 className="mt-4 font-sans text-4xl sm:text-5xl font-bold tracking-tight-heading text-slate-950">
               From the intelligence pathway.
             </h2>

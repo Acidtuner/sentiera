@@ -19,6 +19,71 @@ export type ResourceArticle = {
 
 export const resources: ResourceArticle[] = [
   {
+    slug: "who-keeps-the-commission",
+    title: "When the agent does the shortlisting, who keeps the commission?",
+    excerpt:
+      "When an agent reads widely and hands the buyer three names, the provider no longer has to buy that first click. The listing fee gets harder to justify.",
+    date: "1 December 2026",
+    isoDate: "2026-12-01",
+    readTime: "4 min",
+    image: "/resources/who-keeps-the-commission.jpg",
+    imageAlt: "A fading directory list beside an AI assistant handing a buyer three highlighted cards, with coins flowing back to a provider",
+    paragraphs: [
+      "A family in Pune asks an AI assistant for a health plan that suits two parents in their forties and two school-age children. A buyer in Dubai asks the same kind of assistant for a CNC shop that can machine 200 aluminium housings to a drawing.",
+      "Neither starts on a comparison site. Both get a short answer: three names, a line on why each fits, and a few questions to ask next.",
+      "That is a small change in how people start. For the businesses on the other side of that answer, it changes the economics.",
+    ],
+    sections: [
+      {
+        heading: "What were directories really selling?",
+        paragraphs: [
+          "For years, if you wanted an insurance plan or a supplier, you started on a directory or a comparison site. It gave you discovery: everyone in one place. Comparison: filters, prices, features side by side. And some trust: reviews, ratings, a badge that said someone had looked.",
+          "Providers paid for that, through listing fees, lead fees or a commission on the sale. Not because they loved the directory, but because the directory owned the buyer's first click.",
+        ],
+      },
+      {
+        heading: "Who keeps the commission when the agent does the shortlisting?",
+        paragraphs: [
+          "When an agent reads widely and hands the buyer three names, the provider no longer has to buy that first click. The listing fee gets harder to justify. If the agent sends the buyer straight to the provider, part of what used to go to the middleman can come back into the provider's margin. That is why providers have a reason to want this shift, not just buyers: the buyer gets a shorter path, and the provider can get a better deal.",
+          "But the money moves; it doesn't vanish. Some of it goes back to the buyer as a sharper price. Some of it goes into being findable by agents: clear facts, consistent details, content that answers real questions. And the agent platforms may look for their own share, through ads or referral fees, the way search did.",
+          "So the honest version is this: you stop renting the buyer and start earning the recommendation.",
+        ],
+      },
+      {
+        heading: "Which middlemen get squeezed?",
+        paragraphs: [
+          "Not all of them. A commission for being listed shrinks. A fee for doing the work survives: getting the quotes, handling the paperwork or the claim, seeing the job through. Middlemen who only list lose their margin. Those who own the outcome still do work an agent doesn't.",
+          "In regulated categories like insurance in India, comparison platforms are licensed intermediaries, and buying still runs through regulated channels. They become less central to where people start, not redundant. A lot of what agents read still comes from directories too, along with a brand's own website, reviews and press.",
+        ],
+      },
+      {
+        heading: "Is the agent just a new middleman?",
+        paragraphs: [
+          "In a way, yes, and a more concentrated one. A directory gave you a list and left the choice to you. An agent gives you two or three names and a reason. Agentic search is a recommendation engine.",
+          "It also starts with more trust than a comparison site, for structural reasons rather than proven accuracy. You asked the question yourself. The answer is written for your situation. There is no sponsored badge in sight. So it feels like it is working for you, not for whoever paid to be listed.",
+          "That trust is assumed, not earned. Agents still get facts wrong, and most people never check what the answer was built from. If paid placement comes into the answers, people may start weighing each one the way they now weigh search results.",
+          "So the commission doesn't vanish; it moves towards the new recommender. Brands agents can read clearly stand a better chance of being named without paying for the slot. Others may end up paying the agent's platform the way they once paid the directory.",
+          "The agent recommends, but it can only recommend what it can read and trust.",
+        ],
+      },
+      {
+        heading: "What does an agent read to decide who to name?",
+        paragraphs: [
+          "Not your ad. Not your paid slot.",
+          "It reads what is written about you: on your own site, in listings, reviews and press. What you do, for whom, where. If your site says one thing, your listing another and your reviews a third, the agent has less to go on. If your services page is a slogan and a contact form, it has almost nothing.",
+        ],
+      },
+      {
+        heading: "How does a brand get named, not just listed?",
+        paragraphs: [
+          "Clear facts, stated plainly. Consistent details everywhere you appear. Pages an agent can read and parse, that answer the questions a buyer would ask. Being listed still helps. Being legible to the agent is what gives you a real chance at the answer, and at the margin that comes with it.",
+          "This is the work we do at Sentiera Technologies, for businesses across India and the GCC. Our Complimentary Visibility Review is a 45-minute session on how your business shows up in Google and in AI answers, followed by a short written summary of what we'd address first. We don't promise you will be named. We help make the facts about you clear and consistent, in words an agent can use.",
+          "Book a review at [https://www.sentieratech.com/contact](https://www.sentieratech.com/contact)",
+        ],
+      },
+    ],
+  },
+  {
     slug: "aeo-vs-seo",
     title: "Is AEO just SEO? The myths, and what actually changed in AI search",
     excerpt: "Google says optimising for AI search is still SEO. What changed is how answers are built: one question now fans out into many searches.",

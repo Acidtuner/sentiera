@@ -78,7 +78,7 @@ export const resources: ResourceArticle[] = [
         paragraphs: [
           "Clear facts, stated plainly. Consistent details everywhere you appear. Pages an agent can read and parse, that answer the questions a buyer would ask. Being listed still helps. Being legible to the agent is what gives you a real chance at the answer, and at the margin that comes with it.",
           "This is the work we do at Sentiera Technologies, for businesses across India and the GCC. Our Complimentary Visibility Review is a 45-minute session on how your business shows up in Google and in AI answers, followed by a short written summary of what we'd address first. We don't promise you will be named. We help make the facts about you clear and consistent, in words an agent can use.",
-          "Book a review at [https://www.sentieratech.com/contact](https://www.sentieratech.com/contact)",
+          "[Book a Complimentary Visibility Review](/contact).",
         ],
       },
     ],

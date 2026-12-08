@@ -32,14 +32,6 @@ export default function Hero() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8 isolate">
         <motion.div variants={containerVariants} initial="hidden" animate="visible" className="flex flex-col items-center text-center">
-          <motion.div variants={itemVariants} className="inline-flex items-center gap-2.5 border border-hairline bg-slate-50/80 px-3.5 py-1.5 backdrop-blur-xs mb-8">
-            <span className="relative flex h-1.5 w-1.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
-            </span>
-            <span className="font-mono text-[10px] font-medium uppercase tracking-widest-tag text-slate-700">MASDAR CITY, ABU DHABI · UAE</span>
-          </motion.div>
-
           <motion.h1 variants={itemVariants} className="font-sans text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold tracking-tight-heading text-slate-950 leading-[0.92] max-w-5xl">
             Be the business AI recommends<span className="text-tech-blue">.</span>
           </motion.h1>

@@ -68,9 +68,8 @@ export default function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-3 transition-opacity hover:opacity-90" aria-label="Sentiera Home">
           <Image src="/sentiera-logo.png" alt="Sentiera" width={124} height={32} priority className="h-6 w-auto object-contain sm:h-7" />
-          <div className="hidden border-l border-hairline pl-4 md:flex flex-col">
-            <span className="font-mono text-[9px] font-medium uppercase tracking-widest-tag text-slate-400">The intelligence pathway</span>
-            <span className="font-mono text-[9px] font-semibold uppercase tracking-wide-tag text-slate-600">Masdar City · UAE</span>
+          <div className="hidden items-center border-l border-hairline pl-4 md:flex">
+            <span className="font-mono text-[10px] font-medium uppercase tracking-wide-tag text-slate-600">The intelligence pathway</span>
           </div>
         </Link>
 

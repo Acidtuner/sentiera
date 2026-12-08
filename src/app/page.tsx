@@ -55,16 +55,14 @@ export default function Home() {
           </h2>
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 border border-slate-300">
             <Link href="/aeo-agency-abu-dhabi" className="group bg-white p-8 sm:p-12 border-b md:border-b-0 md:border-r border-slate-300 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Project builds</span>
-              <h3 className="mt-6 font-sans text-2xl font-bold text-slate-950">AI infrastructure & readiness</h3>
+              <h3 className="font-sans text-2xl font-bold text-slate-950">AI infrastructure & readiness</h3>
               <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
                 We rebuild your digital footprint for machine readability. Semantic HTML, FAQ schema and entity-rich content so large language models can extract and cite you. Custom agents and intent workflows built to scale.
               </p>
               <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-tech-blue">How project builds work →</span>
             </Link>
             <Link href="/ai-visibility-retainer-gcc" className="group bg-white p-8 sm:p-12 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Monthly ecosystem</span>
-              <h3 className="mt-6 font-sans text-2xl font-bold text-slate-950">Stay on the AI shortlist, month after month</h3>
+              <h3 className="font-sans text-2xl font-bold text-slate-950">Stay on the AI shortlist, month after month</h3>
               <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
                 Continuous structured content, high-fidelity video and authoritative digital PR that feeds answer engines. The work that keeps a GCC brand on the shortlist after the first build.
               </p>

@@ -12,7 +12,8 @@ type Props = {
 const SITE = "https://www.sentieratech.com";
 
 export function generateStaticParams() {
-  return resources.map((item) => ({ slug: item.slug }));
+  // Articles without a hero image are static routes under src/app/resources/<slug>.
+  return resources.filter((item) => item.image).map((item) => ({ slug: item.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

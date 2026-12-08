@@ -19,28 +19,31 @@ export type ResourceArticle = {
 
 export const resources: ResourceArticle[] = [
   {
-    slug: "why-chatgpt-doesnt-mention-my-company",
-    title: "Why doesn't ChatGPT mention my company?",
-    excerpt: "ChatGPT can only use what it can find, understand and trust. A missing mention is usually a finding problem, not a ranking one.",
-    date: "8 December 2026",
-    isoDate: "2026-12-08",
-    readTime: "7 min",
-  },
-  {
     slug: "get-cited-in-google-ai-overviews",
     title: "How to get your business cited in Google AI Overviews",
-    excerpt: "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees.",
+    excerpt: "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees. What its guidance says and how to measure it.",
     date: "8 December 2026",
     isoDate: "2026-12-08",
     readTime: "8 min",
+    paragraphs: [], // body lives in content/<slug>.md and renders from src/app/resources/<slug>
+  },
+  {
+    slug: "why-chatgpt-doesnt-mention-my-company",
+    title: "Why doesn't ChatGPT mention my company?",
+    excerpt: "ChatGPT can only use what it can find, understand and trust. Why a company gets left out, how to check, and what a free diagnostic can and cannot show.",
+    date: "8 December 2026",
+    isoDate: "2026-12-08",
+    readTime: "7 min",
+    paragraphs: [], // body lives in content/<slug>.md and renders from src/app/resources/<slug>
   },
   {
     slug: "make-your-website-easier-for-ai-to-cite",
     title: "How to make your website easier for AI models to read and cite",
-    excerpt: "Put facts in visible text, one clear page per service, and keep schema faithful to the page.",
+    excerpt: "Put facts in visible text, one clear page per service, and keep schema faithful to the page. What helps AI models read and cite a site, and what doesn't.",
     date: "8 December 2026",
     isoDate: "2026-12-08",
     readTime: "7 min",
+    paragraphs: [], // body lives in content/<slug>.md and renders from src/app/resources/<slug>
   },
   {
     slug: "who-keeps-the-commission",

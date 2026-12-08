@@ -17,7 +17,7 @@ export default async function ResourceOgImage({
   const title = article?.title || "Sentiera Resources";
 
   let imageSrc = "";
-  if (article) {
+  if (article?.image) {
     const file = await readFile(path.join(process.cwd(), "public", article.image.replace(/^\//, "")));
     imageSrc = `data:image/jpeg;base64,${file.toString("base64")}`;
   }

@@ -5,7 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { resources } from "@/lib/resources";
 
-const LATEST = resources.slice(0, 4);
+// Only articles with a hero image feature on the homepage carousel.
+const LATEST = resources
+  .filter((article): article is typeof article & { image: string } => Boolean(article.image))
+  .slice(0, 4);
 
 export default function ResourcesCarousel() {
   const [index, setIndex] = useState(0);
@@ -58,8 +61,8 @@ export default function ResourcesCarousel() {
           >
             <div className="relative aspect-[3/2] overflow-hidden bg-slate-100">
               <Image
-                src={article.image || "/sentiera-logo.png"}
-                alt={article.imageAlt || article.title}
+                src={article.image}
+                alt={article.imageAlt ?? article.title}
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 60vw, 100vw"

@@ -5,7 +5,9 @@ import Image from "next/image";
 /**
  * Renders the six AEO pages from the Markdown-plus-markers files in /content.
  * Markers ([[eyebrow|…]], [[button-primary|…]], [[cta-band]] and so on) are
- * translated into components and never reach the page.
+ * translated into components and never reach the page. The eyebrow is parsed
+ * but deliberately not rendered: Jay asked on 8 December 2026 to remove the
+ * faint label above the headline.
  */
 
 type ButtonItem = { kind: "primary" | "secondary" | "text"; label: string; href: string };
@@ -354,12 +356,6 @@ export function MarketingPage({ content, jsonLd }: { content: ParsedContent; jso
           style={{ backgroundImage: "radial-gradient(ellipse 55% 45% at 50% 35%, rgba(255,46,156,0.12), transparent 60%)" }}
         />
         <div className="relative z-10 mx-auto max-w-4xl px-6 lg:px-8 text-center">
-          {content.eyebrow && (
-            <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-4">
-              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              <span>{content.eyebrow}</span>
-            </div>
-          )}
           <h1 className="font-sans text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight-heading text-slate-950 leading-[0.95]">{content.h1}</h1>
           {content.subhead && <p className="mt-4 font-sans text-xl sm:text-2xl text-slate-700">{content.subhead}</p>}
           <div className="mt-6 space-y-4 font-sans text-lg text-slate-700 leading-relaxed max-w-3xl mx-auto text-left">

@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews#article",
+      "headline": "How to get your business cited in Google AI Overviews",
+      "description": "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees. What its guidance says and how to measure it.",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews",
+      "image": "https://www.sentieratech.com/sentiera-logo.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies",
+        "url": "https://www.sentieratech.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.sentieratech.com/sentiera-logo.png"
+        }
+      },
+      "citation": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I get my business cited in Google AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no special markup or guaranteed method. Google says this is still SEO: the page must be indexed and eligible for a snippet, the content should be useful and crawlable, and indexing is not guaranteed. State your facts clearly in the page text, measure impressions in Search Console where the report is available, and read the answers themselves if you need to know whether you were named."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there special schema or an llms.txt file for AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for Google Search. Google says structured data is not required for generative AI search and there is no special schema.org markup you need to add, though ordinary structured data still helps with rich results. It also says Google Search ignores llms.txt; the file will neither harm nor help visibility in Google Search."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a good ranking guarantee a citation in an AI Overview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google says indexing and serving are not guaranteed even when requirements are met. A classic ranking and a supporting link in an AI Overview are related — both draw on Search — but they are not the same result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Search Console tell me if AI Overviews named my brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly. The Generative AI performance report counts impressions and clicks, meaning times a link to your site was shown. It does not record whether the answer named you or recommended you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I test in Arabic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if your buyers search in Arabic. Google's AI Mode has worked in Modern Standard Arabic since 8 October 2025. The pages that answer those questions need to exist in Arabic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Sentiera guarantee an AI Overview citation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We will not sell a guaranteed place in an organic AI Overview."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://www.sentieratech.com/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to get your business cited in Google AI Overviews",
+          "item": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews"
+        }
+      ]
+    }
+  ]
+}

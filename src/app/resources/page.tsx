@@ -59,10 +59,12 @@ export default function Resources() {
             {resources.map((post) => (
               <li key={post.slug}>
                 <Link href={`/resources/${post.slug}`} className="group grid grid-cols-1 md:grid-cols-5 gap-6 border border-hairline bg-white p-4 sm:p-5 hover:border-accent/40 transition-colors">
-                  <div className="md:col-span-2 relative aspect-[3/2] overflow-hidden bg-slate-100">
-                    <Image src={post.image} alt={post.imageAlt} fill className="object-cover" sizes="(min-width: 768px) 40vw, 100vw" />
-                  </div>
-                  <div className="md:col-span-3 flex flex-col justify-center py-2">
+                  {post.image ? (
+                    <div className="md:col-span-2 relative aspect-[3/2] overflow-hidden bg-slate-100">
+                      <Image src={post.image} alt={post.imageAlt || post.title} fill className="object-cover" sizes="(min-width: 768px) 40vw, 100vw" />
+                    </div>
+                  ) : null}
+                  <div className={post.image ? "md:col-span-3 flex flex-col justify-center py-2" : "md:col-span-5 flex flex-col justify-center py-2"}>
                     <p className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
                       {post.date} · {post.readTime}
                     </p>

@@ -1,0 +1,40 @@
+{
+  "route": "/ai-visibility-retainer-gcc",
+  "canonical": "https://www.sentieratech.com/ai-visibility-retainer-gcc",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "title": "AI visibility retainer for B2B companies in the GCC",
+  "title_length": 51,
+  "description": "Ongoing AI visibility for B2B brands in the UAE and wider GCC: structured content, video and digital PR after the first site build. No guaranteed mentions.",
+  "description_length": 155,
+  "openGraph": {
+    "title": "AI visibility retainer for B2B companies in the GCC",
+    "description": "Ongoing AI visibility for B2B brands in the UAE and wider GCC: structured content, video and digital PR after the first site build. No guaranteed mentions.",
+    "url": "https://www.sentieratech.com/ai-visibility-retainer-gcc",
+    "siteName": "Sentiera Technologies",
+    "type": "website",
+    "locale": "en_US",
+    "images": [
+      {
+        "url": "https://www.sentieratech.com/sentiera-logo.png",
+        "width": null,
+        "height": null,
+        "alt": "Sentiera Technologies"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "AI visibility retainer for B2B companies in the GCC",
+    "description": "Ongoing AI visibility for B2B brands in the UAE and wider GCC: structured content, video and digital PR after the first site build. No guaranteed mentions.",
+    "images": [
+      "https://www.sentieratech.com/sentiera-logo.png"
+    ]
+  },
+  "h1": "Stay on the AI shortlist, month after month",
+  "wordCount": 1102,
+  "readMinutes": 6,
+  "faqCount": 6
+}

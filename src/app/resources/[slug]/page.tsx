@@ -12,7 +12,8 @@ type Props = {
 const SITE = "https://www.sentieratech.com";
 
 export function generateStaticParams() {
-  return resources.map((item) => ({ slug: item.slug }));
+  // Articles without a hero image are static routes under src/app/resources/<slug>.
+  return resources.filter((item) => item.image).map((item) => ({ slug: item.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = getResource(slug);
   if (!article) return { title: "Resource" };
   const path = `/resources/${article.slug}`;
-  const imageUrl = `${SITE}${article.image}`;
+  const imageUrl = article.image ? `${SITE}${article.image}` : `${SITE}/sentiera-logo.png`;
   return {
     title: article.title,
     description: article.excerpt,
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           secureUrl: imageUrl,
           width: 1168,
           height: 784,
-          alt: article.imageAlt,
+          alt: article.imageAlt || article.title,
           type: "image/jpeg",
         },
       ],
@@ -118,11 +119,13 @@ export default async function ResourceArticle({ params }: Props) {
         </div>
       </header>
 
-      <div className="mx-auto max-w-4xl px-6 lg:px-8 py-10">
-        <div className="relative aspect-[3/2] overflow-hidden border border-hairline bg-slate-100">
-          <Image src={article.image} alt={article.imageAlt} fill className="object-cover" priority sizes="(min-width: 1024px) 896px, 100vw" />
+      {article.image ? (
+        <div className="mx-auto max-w-4xl px-6 lg:px-8 py-10">
+          <div className="relative aspect-[3/2] overflow-hidden border border-hairline bg-slate-100">
+            <Image src={article.image} alt={article.imageAlt || article.title} fill className="object-cover" priority sizes="(min-width: 1024px) 896px, 100vw" />
+          </div>
         </div>
-      </div>
+      ) : null}
 
       <div className="mx-auto max-w-3xl px-6 lg:px-8 pb-20">
         <div className="space-y-6 font-sans text-base sm:text-lg text-slate-700 leading-relaxed">

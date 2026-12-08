@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.sentieratech.com/cortex#app",
+      "name": "Sentiera Cortex",
+      "alternateName": "Cortex Snapshot",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.sentieratech.com/cortex",
+      "isAccessibleForFree": true,
+      "description": "A free AI-visibility snapshot that reports website readiness (how clearly public pages state who you are and what you offer) and, separately, whether a live check mentioned the brand or URL. The free check runs on xAI's model only. It is a diagnostic indicator and does not guarantee rankings, citations or leads.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.sentieratech.com/free-ai-visibility-checker#webpage",
+      "url": "https://www.sentieratech.com/free-ai-visibility-checker",
+      "name": "A free tool to check if your website shows up in AI answers",
+      "description": "Cortex is a free snapshot of how clearly your website states who you are, plus a separate live-mention check on xAI's model only. Not a ChatGPT tracker.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Sentiera Technologies",
+        "url": "https://www.sentieratech.com"
+      },
+      "about": {
+        "@id": "https://www.sentieratech.com/cortex#app"
+      },
+      "mainEntity": {
+        "@id": "https://www.sentieratech.com/free-ai-visibility-checker#faq"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/free-ai-visibility-checker#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free tool to check if my website shows up in AI answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cortex is Sentiera's free AI-visibility snapshot. It reviews how clearly your public pages state who you are and what you offer, and separately records whether a live check mentioned your brand or URL. The free check runs on xAI's model only, so it is not a view of ChatGPT, Gemini or other services. It is a diagnostic indicator, not a promise of rankings, citations or leads. Run it at sentieratech.com/cortex."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Cortex really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Cortex Snapshot is free. A Complimentary Visibility Review is a separate conversation if you want a specialist to walk through the findings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the free check include ChatGPT or Google AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The free check runs on xAI's model only. Gemini and Claude are expected with the paid version. If you need those other services, ask them your buyer questions directly, more than once, and treat each service separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cortex require an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do not need a paid plan. You do need to give a name, work email, company and website so the snapshot can be prepared and emailed to you. Sentiera does not sell this data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO is about how pages rank in search results. Cortex looks at whether your public pages state the facts an AI-assisted search needs in order to understand and cite your brand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the snapshot take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the site can be read, you usually get the snapshot on screen, and by email, within a minute."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a good Cortex score mean ChatGPT will recommend me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Website readiness and a single observed mention are not the same as being recommended by ChatGPT or cited in Google AI Overviews. Cortex does not guarantee rankings, citations or leads."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/free-ai-visibility-checker#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "A free tool to check if your website shows up in AI answers",
+          "item": "https://www.sentieratech.com/free-ai-visibility-checker"
+        }
+      ]
+    }
+  ]
+}

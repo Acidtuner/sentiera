@@ -1,0 +1,40 @@
+{
+  "route": "/aeo-agency-abu-dhabi",
+  "canonical": "https://www.sentieratech.com/aeo-agency-abu-dhabi",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "title": "AEO agency in Abu Dhabi and the UAE | Sentiera Technologies",
+  "title_length": 59,
+  "description": "Sentiera is an AEO and AI-visibility firm in Masdar City, Abu Dhabi: project builds, an AI visibility retainer and a free Cortex snapshot. No guarantees.",
+  "description_length": 153,
+  "openGraph": {
+    "title": "AEO agency in Abu Dhabi and the UAE | Sentiera Technologies",
+    "description": "Sentiera is an AEO and AI-visibility firm in Masdar City, Abu Dhabi: project builds, an AI visibility retainer and a free Cortex snapshot. No guarantees.",
+    "url": "https://www.sentieratech.com/aeo-agency-abu-dhabi",
+    "siteName": "Sentiera Technologies",
+    "type": "website",
+    "locale": "en_US",
+    "images": [
+      {
+        "url": "https://www.sentieratech.com/sentiera-logo.png",
+        "width": null,
+        "height": null,
+        "alt": "Sentiera Technologies"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "AEO agency in Abu Dhabi and the UAE | Sentiera Technologies",
+    "description": "Sentiera is an AEO and AI-visibility firm in Masdar City, Abu Dhabi: project builds, an AI visibility retainer and a free Cortex snapshot. No guarantees.",
+    "images": [
+      "https://www.sentieratech.com/sentiera-logo.png"
+    ]
+  },
+  "h1": "AEO agency in Abu Dhabi and the UAE",
+  "wordCount": 1652,
+  "readMinutes": 9,
+  "faqCount": 8
+}

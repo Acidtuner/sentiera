@@ -47,7 +47,6 @@ Many other free checkers are built as multi-engine mention checkers: they ask on
 
 Cortex answers a different first question: do your public pages state the facts clearly enough for an AI-assisted search to understand you? The live check is a second, separate signal, and only on the model named above. If you need a picture of ChatGPT or Google AI Overviews specifically, you still have to ask those services the questions your buyers ask, more than once, and record cited, mentioned and recommended separately. Cortex will not do that job on the free plan.
 
-Sentiera Cortex is Sentiera's own snapshot. It is not Palo Alto Networks' Cortex Cloud, or any other product that uses the Cortex name. Sentiera Technologies Limited (sentieratech.com), in Masdar City, Abu Dhabi, is not Sentera or Sentier Technologies.
 
 ## What to do with the snapshot
 

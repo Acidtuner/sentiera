@@ -54,10 +54,6 @@ The free check runs on xAI's model only, so it is not a view of ChatGPT, Gemini 
 
 Cortex is a diagnostic indicator. It does not guarantee rankings, citations or leads. [What Cortex does and does not measure](/free-ai-visibility-checker).
 
-## Not Sentera, and not that Cortex
-
-Sentiera Technologies Limited, at sentieratech.com, is a company in Masdar City, Abu Dhabi. It is not Sentera (sentera.com) and it is not Sentier Technologies (sentiertech.com). Sentiera Cortex is Sentiera's own free AI-visibility snapshot. It is not Palo Alto Networks' Cortex Cloud, or any other product that uses the Cortex name.
-
 ## Frequently asked questions
 
 ### Is there an AEO agency in Abu Dhabi and the UAE?

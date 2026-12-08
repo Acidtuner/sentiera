@@ -1,0 +1,48 @@
+{
+  "route": "/resources/get-cited-in-google-ai-overviews",
+  "canonical": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "title": "How to get cited in Google AI Overviews | Sentiera",
+  "title_length": 50,
+  "description": "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees. What its guidance says and how to measure it.",
+  "description_length": 154,
+  "openGraph": {
+    "title": "How to get cited in Google AI Overviews | Sentiera",
+    "description": "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees. What its guidance says and how to measure it.",
+    "url": "https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews",
+    "siteName": "Sentiera Technologies",
+    "type": "article",
+    "locale": "en_US",
+    "images": [
+      {
+        "url": "https://www.sentieratech.com/sentiera-logo.png",
+        "width": null,
+        "height": null,
+        "alt": "Sentiera Technologies"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "How to get cited in Google AI Overviews | Sentiera",
+    "description": "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees. What its guidance says and how to measure it.",
+    "images": [
+      "https://www.sentieratech.com/sentiera-logo.png"
+    ]
+  },
+  "h1": "How to get your business cited in Google AI Overviews",
+  "wordCount": 1527,
+  "readMinutes": 8,
+  "faqCount": 6,
+  "article": {
+    "publishedTime": "2026-12-08",
+    "modifiedTime": "2026-12-08",
+    "authors": [
+      "Sentiera Technologies"
+    ],
+    "section": "Resources"
+  }
+}

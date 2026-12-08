@@ -58,8 +58,8 @@ export default function ResourcesCarousel() {
           >
             <div className="relative aspect-[3/2] overflow-hidden bg-slate-100">
               <Image
-                src={article.image}
-                alt={article.imageAlt}
+                src={article.image || "/sentiera-logo.png"}
+                alt={article.imageAlt || article.title}
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 60vw, 100vw"

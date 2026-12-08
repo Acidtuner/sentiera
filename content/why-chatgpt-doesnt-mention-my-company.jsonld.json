@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company#article",
+      "headline": "Why doesn't ChatGPT mention my company when people ask about my industry?",
+      "description": "ChatGPT can only use what it can find, understand and trust. Why a company gets left out, how to check, and what a free diagnostic can and cannot show.",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company",
+      "image": "https://www.sentieratech.com/sentiera-logo.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies",
+        "url": "https://www.sentieratech.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.sentieratech.com/sentiera-logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why doesn't ChatGPT mention my company when people ask about my industry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because it can only work with what it can find, understand and trust. Unclear pages, facts that disagree across the web, or a lack of independent coverage are common reasons it leaves a company out or describes it inaccurately. A single test is not enough to know which of those applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If my SEO rankings are strong, why am I still missing from ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A ranking is not a mention. You can rank well for your own brand or product names and still be left out when a buyer asks who to shortlist. Different AI services also lean on different kinds of sites, so ChatGPT and Google AI Overviews each need their own check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many times should I ask the same question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "More than once. AI answers vary from run to run. Ask again on another day, keep the wording stable, and look at the pattern. Log the date, because a model change can sit between two tests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I test in Arabic as well as English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if your buyers use both. We would test the same questions in both languages rather than assume one stands in for the other. Google's AI Mode, for example, has worked in Modern Standard Arabic since October 2025."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can anyone guarantee that ChatGPT will mention my company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Sentiera will not sell a guaranteed place in an organic answer, and nobody can honestly promise that ChatGPT will name a particular business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a free tool tell me if ChatGPT mentions me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if that tool actually asks ChatGPT. Cortex is free, but the free check runs on xAI's model only, so it is not a view of ChatGPT. It will tell you how clearly your pages are written, and whether that limited live check mentioned you."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://www.sentieratech.com/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why doesn't ChatGPT mention my company when people ask about my industry?",
+          "item": "https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company"
+        }
+      ]
+    }
+  ]
+}

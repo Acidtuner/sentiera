@@ -1,0 +1,48 @@
+{
+  "route": "/resources/make-your-website-easier-for-ai-to-cite",
+  "canonical": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "title": "Make your website easier for AI models to cite | Sentiera",
+  "title_length": 57,
+  "description": "Put facts in visible text, one clear page per service, and keep schema faithful to the page. What helps AI models read and cite a site, and what doesn't.",
+  "description_length": 153,
+  "openGraph": {
+    "title": "Make your website easier for AI models to cite | Sentiera",
+    "description": "Put facts in visible text, one clear page per service, and keep schema faithful to the page. What helps AI models read and cite a site, and what doesn't.",
+    "url": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite",
+    "siteName": "Sentiera Technologies",
+    "type": "article",
+    "locale": "en_US",
+    "images": [
+      {
+        "url": "https://www.sentieratech.com/sentiera-logo.png",
+        "width": null,
+        "height": null,
+        "alt": "Sentiera Technologies"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Make your website easier for AI models to cite | Sentiera",
+    "description": "Put facts in visible text, one clear page per service, and keep schema faithful to the page. What helps AI models read and cite a site, and what doesn't.",
+    "images": [
+      "https://www.sentieratech.com/sentiera-logo.png"
+    ]
+  },
+  "h1": "How to make your website easier for AI models to read and cite",
+  "wordCount": 1305,
+  "readMinutes": 7,
+  "faqCount": 6,
+  "article": {
+    "publishedTime": "2026-12-08",
+    "modifiedTime": "2026-12-08",
+    "authors": [
+      "Sentiera Technologies"
+    ],
+    "section": "Resources"
+  }
+}

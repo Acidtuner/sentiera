@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.sentieratech.com/ai-visibility-retainer-gcc#service",
+      "name": "AI visibility retainer",
+      "serviceType": "AI visibility retainer",
+      "url": "https://www.sentieratech.com/ai-visibility-retainer-gcc",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Abu Dhabi"
+        },
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Gulf Cooperation Council"
+        }
+      ],
+      "description": "An ongoing engagement of structured content, high-fidelity video and authoritative digital PR, after a project build, for B2B and other high-value brands in the UAE and the wider GCC. It does not guarantee that an AI assistant will name or recommend a brand."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/ai-visibility-retainer-gcc#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer an AI visibility retainer for B2B companies in the GCC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After the first build, Sentiera's AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. It does not guarantee mentions, citations or leads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the project build and the retainer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The project build reworks your site so AI systems can read and cite it — clear service pages and plain answers to buyer questions. The retainer is the ongoing work after that: content, video and digital PR that keeps those facts and the coverage around them current. If the site itself is unclear, the build usually comes first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I measure whether an AI visibility retainer is working?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treat cited, mentioned and recommended as different results, and also check whether the answer gets your offer, location and services right. Answers vary by run and by service, so a single check is not a verdict. Our suggested starting point is a small, fixed set of around ten buyer questions, asked in English and in Arabic if your buyers use both, with the date and any known model changes logged. Search Console's Generative AI performance report, where it is available, shows impressions in Google AI Overviews and AI Mode, but not whether you were named. The method is explained in Cited isn't recommended."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start with a free check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Cortex snapshot is free. It reports website readiness and, separately, whether a live check mentioned your brand or URL. It is a diagnostic indicator, not a guarantee, and the free run is not a view of ChatGPT or Gemini. See what Cortex does and does not measure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also work as an AEO agency in Abu Dhabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work, including the project build and this retainer. The AEO agency in Abu Dhabi page sets that out in full."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the retainer guarantee that ChatGPT or Google AI will recommend us?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. None of this work guarantees that an AI answer will cite, name or recommend you. We will not sell a guaranteed place in an organic answer."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/ai-visibility-retainer-gcc#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stay on the AI shortlist, month after month",
+          "item": "https://www.sentieratech.com/ai-visibility-retainer-gcc"
+        }
+      ]
+    }
+  ]
+}

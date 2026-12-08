@@ -9,12 +9,22 @@ Canonical site: https://www.sentieratech.com
 - [Cortex](https://www.sentieratech.com/cortex): AI visibility diagnostic. Enter a company URL and a target keyword.
 - [Sourza](https://www.sentieratech.com/products/sourza): Autonomous B2B procurement marketplace connecting industrial manufacturing with GCC enterprise buyers.
 
+## Services
+
+- [AEO agency in Abu Dhabi](https://www.sentieratech.com/aeo-agency-abu-dhabi): Answer-engine optimisation and AI visibility for UAE and GCC businesses.
+- [AI visibility retainer](https://www.sentieratech.com/ai-visibility-retainer-gcc): Ongoing content, video and digital PR after the first build.
+- [What Cortex measures](https://www.sentieratech.com/free-ai-visibility-checker): What the free snapshot checks, and what it does not.
+
 ## Company
 
 - [About](https://www.sentieratech.com/about): Vision, mission, hybrid model, founder note.
 - [Contact](https://www.sentieratech.com/contact): Book a 45-minute visibility review. hello@sentieratech.com
 
 ## Resources
+
+- [Why doesn't ChatGPT mention my company?](https://www.sentieratech.com/resources/why-chatgpt-doesnt-mention-my-company)
+- [How to get cited in Google AI Overviews](https://www.sentieratech.com/resources/get-cited-in-google-ai-overviews)
+- [Make your website easier for AI models to cite](https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite)
 
 - [The AI Procurement Pipeline](https://www.sentieratech.com/resources/ai-procurement-pipeline): Why B2B buyers are bypassing manufacturer websites.
 - [Knowledge Graphs vs. Keywords](https://www.sentieratech.com/resources/knowledge-graphs-vs-keywords): The technical shift to answer engine optimisation.

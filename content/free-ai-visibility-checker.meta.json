@@ -1,0 +1,40 @@
+{
+  "route": "/free-ai-visibility-checker",
+  "canonical": "https://www.sentieratech.com/free-ai-visibility-checker",
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "title": "Free AI visibility checker: what Cortex measures | Sentiera",
+  "title_length": 59,
+  "description": "Cortex is a free snapshot of how clearly your website states who you are, plus a separate live-mention check on xAI's model only. Not a ChatGPT tracker.",
+  "description_length": 152,
+  "openGraph": {
+    "title": "Free AI visibility checker: what Cortex measures | Sentiera",
+    "description": "Cortex is a free snapshot of how clearly your website states who you are, plus a separate live-mention check on xAI's model only. Not a ChatGPT tracker.",
+    "url": "https://www.sentieratech.com/free-ai-visibility-checker",
+    "siteName": "Sentiera Technologies",
+    "type": "website",
+    "locale": "en_US",
+    "images": [
+      {
+        "url": "https://www.sentieratech.com/cortex-example-snapshot.jpg",
+        "width": 1168,
+        "height": 784,
+        "alt": "Example Cortex snapshot showing website readiness and observed mention"
+      }
+    ]
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Free AI visibility checker: what Cortex measures | Sentiera",
+    "description": "Cortex is a free snapshot of how clearly your website states who you are, plus a separate live-mention check on xAI's model only. Not a ChatGPT tracker.",
+    "images": [
+      "https://www.sentieratech.com/cortex-example-snapshot.jpg"
+    ]
+  },
+  "h1": "A free tool to check if your website shows up in AI answers",
+  "wordCount": 1047,
+  "readMinutes": 6,
+  "faqCount": 7
+}

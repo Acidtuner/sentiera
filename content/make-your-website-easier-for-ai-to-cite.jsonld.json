@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite#article",
+      "headline": "How to make your website easier for AI models to read and cite",
+      "description": "Put facts in visible text, one clear page per service, and keep schema faithful to the page. What helps AI models read and cite a site, and what doesn't.",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite",
+      "image": "https://www.sentieratech.com/sentiera-logo.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies",
+        "url": "https://www.sentieratech.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.sentieratech.com/sentiera-logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make my website easier for AI models to read and cite?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put the facts in visible text, on a stable URL, with one clear page per service. Use semantic HTML, keep any structured data faithful to the page, and do not leave the only statement of your offer inside a PDF or an image. This does not guarantee a citation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to rebuild the site in a particular framework or use server-side rendering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not as a general rule, and not as a requirement from Google. Google says it can process content within JavaScript as long as it isn't blocked, though SEO on a JavaScript framework is generally more complex. Its guide does not say that one rendering method is mandatory. Choose a stack that keeps the facts crawlable, and check that the content is visible in the page a crawler receives."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I add an llms.txt file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is optional. Google Search ignores llms.txt, so it will neither help nor harm visibility in Google Search, including AI Overviews. Other systems may read it. It is not a substitute for clear pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is FAQ schema enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Schema that does not match the visible text is not a shortcut. An FAQ is useful when it answers real buyer questions and those answers are on the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if most of our product detail is in PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the PDFs if people need them, and also put the facts an assistant would need to repeat — what the product is, who it is for, and where you supply it — in HTML. Otherwise there may be nothing to cite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will this guarantee that ChatGPT or Google will mention us?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Clearer pages make a citation more possible. They do not promise one."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://www.sentieratech.com/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to make your website easier for AI models to read and cite",
+          "item": "https://www.sentieratech.com/resources/make-your-website-easier-for-ai-to-cite"
+        }
+      ]
+    }
+  ]
+}

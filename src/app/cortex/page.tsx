@@ -160,6 +160,9 @@ export default function CortexPage() {
                   <Link href="/contact" className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-slate-600 hover:text-tech-blue">
                     Prefer to talk? Book a Complimentary Visibility Review.
                   </Link>
+                  <Link href="/free-ai-visibility-checker" className="mt-3 inline-block font-mono text-xs uppercase tracking-wider text-slate-600 hover:text-tech-blue">
+                    What Cortex does and does not measure →
+                  </Link>
                 </div>
                 <div>
                   <AuditForm onSubmit={handleRunAudit} isLoading={isLoading} showManual={showManual} />

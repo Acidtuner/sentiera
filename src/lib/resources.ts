@@ -11,13 +11,37 @@ export type ResourceArticle = {
   date: string;
   isoDate: string;
   readTime: string;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
   paragraphs: string[];
   sections?: ResourceSection[];
 };
 
 export const resources: ResourceArticle[] = [
+  {
+    slug: "why-chatgpt-doesnt-mention-my-company",
+    title: "Why doesn't ChatGPT mention my company?",
+    excerpt: "ChatGPT can only use what it can find, understand and trust. A missing mention is usually a finding problem, not a ranking one.",
+    date: "8 December 2026",
+    isoDate: "2026-12-08",
+    readTime: "7 min",
+  },
+  {
+    slug: "get-cited-in-google-ai-overviews",
+    title: "How to get your business cited in Google AI Overviews",
+    excerpt: "Google says optimising for AI Overviews is still SEO: no special markup, no llms.txt benefit, no guarantees.",
+    date: "8 December 2026",
+    isoDate: "2026-12-08",
+    readTime: "8 min",
+  },
+  {
+    slug: "make-your-website-easier-for-ai-to-cite",
+    title: "How to make your website easier for AI models to read and cite",
+    excerpt: "Put facts in visible text, one clear page per service, and keep schema faithful to the page.",
+    date: "8 December 2026",
+    isoDate: "2026-12-08",
+    readTime: "7 min",
+  },
   {
     slug: "who-keeps-the-commission",
     title: "When the agent does the shortlisting, who keeps the commission?",

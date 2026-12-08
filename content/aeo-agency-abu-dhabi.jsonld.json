@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.sentieratech.com/aeo-agency-abu-dhabi#service",
+      "name": "Answer engine optimisation (AEO) and AI visibility",
+      "serviceType": "Answer engine optimisation (AEO) and AI visibility",
+      "url": "https://www.sentieratech.com/aeo-agency-abu-dhabi",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Sentiera Technologies Limited",
+        "url": "https://www.sentieratech.com"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Abu Dhabi"
+        },
+        {
+          "@type": "City",
+          "name": "Dubai"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Gulf Cooperation Council"
+        }
+      ],
+      "description": "Project builds that rework a site so AI systems can read and cite it, an ongoing AI visibility retainer, and a free Cortex diagnostic snapshot, for enterprise and other high-value businesses in the UAE and the wider GCC. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. It does not guarantee that an AI assistant will name or recommend a brand."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sentieratech.com/aeo-agency-abu-dhabi#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there an AEO agency in Abu Dhabi and the UAE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work for enterprise and other high-value businesses in the UAE and the wider GCC. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. We do not claim to be the single \"best\" AEO agency in the UAE; that depends on the brand, the language and the questions you need answered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which agencies help brands in the UAE get recommended by ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Several firms in the UAE now offer this work. Sentiera's part is to make a brand easier for AI systems, including ChatGPT, to understand, cite and recommend: a project build that reworks site content, an ongoing retainer for content, video and digital PR, and a free Cortex snapshot as a first diagnostic. We cannot guarantee that ChatGPT will name or recommend a brand. Answers vary by question, phrasing, time and model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer an AI visibility retainer for B2B companies in the GCC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After the first build, the AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. See the AI visibility retainer for B2B companies in the GCC page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free tool to check whether my website shows up in AI answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cortex is Sentiera's free AI-visibility snapshot. It reviews how clearly your public pages state who you are and what you offer, and separately records whether a live check mentioned your brand or URL. The free check runs on xAI's model only, so it is not a view of ChatGPT, Gemini or other services. It is a diagnostic indicator, not a promise of rankings, citations or leads. Run it at sentieratech.com/cortex."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why might ChatGPT not mention my company when people ask about my industry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT can only work with what it can find, understand and trust. If your pages do not state clearly who you are, where you operate and what you offer, or if there is little independent coverage for it to check, it may leave you out or describe you inaccurately. A first step is to measure the questions your buyers actually ask, then fix the site and the sources those answers use. We write about how to separate cited, mentioned and recommended in Cited isn't recommended: what to measure in AI search. Our guide Why doesn't ChatGPT mention my company? goes through the usual causes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get my business cited in Google AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's own guidance is that there are no extra requirements or special tricks for AI Overviews and AI Mode beyond solid SEO: crawlable, useful pages that state facts clearly. Our project build applies that in practice: one clear page per service, plain statements of who you are and what you offer, and answers to the questions buyers ask. We also recommend checking Google Search Console's Generative AI performance report where it is available, and testing your buyer questions on more than one AI service. None of this guarantees a citation. We discuss Google's guidance further in Is AEO just SEO? and in our guide How to get your business cited in Google AI Overviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an AEO agency or an SEO agency in the Middle East?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Google Search, Google describes optimising for generative AI features as still SEO. Our view is that most firms need the SEO basics done with AI answers in mind, rather than a separate AEO programme. That is the work Sentiera does. If your current SEO partner already measures how AI assistants describe you, and can rework pages so they answer buyer questions plainly, you may not need a second supplier. If they cannot show that baseline, that is the gap this work is meant to fill."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should we hire an AEO agency or build an in-house team in Dubai or Abu Dhabi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on whether your team can already measure AI answers, rework content, and keep coverage elsewhere up to date, in the languages your buyers use. Sentiera can do that work as a project build and, if needed, a retainer, with strategy in Abu Dhabi and production in Bangalore. A Complimentary Visibility Review is the starting conversation if you want to talk through which of those routes fits."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.sentieratech.com/aeo-agency-abu-dhabi#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sentieratech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AEO agency in Abu Dhabi and the UAE",
+          "item": "https://www.sentieratech.com/aeo-agency-abu-dhabi"
+        }
+      ]
+    }
+  ]
+}

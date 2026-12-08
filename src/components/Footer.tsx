@@ -30,6 +30,8 @@ export default function Footer() {
               <li><Link href="/products" className="hover:text-white transition-colors">Products</Link></li>
               <li><Link href="/products/sourza" className="hover:text-white transition-colors">Sourza</Link></li>
               <li><Link href="/cortex" className="hover:text-white transition-colors">Cortex</Link></li>
+              <li><Link href="/aeo-agency-abu-dhabi" className="hover:text-white transition-colors">AEO agency, Abu Dhabi</Link></li>
+              <li><Link href="/ai-visibility-retainer-gcc" className="hover:text-white transition-colors">AI visibility retainer</Link></li>
               <li><Link href="/resources" className="hover:text-white transition-colors">Resources</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>

@@ -9,6 +9,9 @@ const staticRoutes = [
   "/products",
   "/products/sourza",
   "/cortex",
+  "/aeo-agency-abu-dhabi",
+  "/ai-visibility-retainer-gcc",
+  "/free-ai-visibility-checker",
   "/resources",
   "/contact",
   "/privacy",
@@ -19,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((path) => ({
       url: `${SITE}${path || "/"}`,
-      lastModified: "2026-11-18",
+      lastModified: "2026-12-08",
       changeFrequency: path === "" ? ("weekly" as const) : ("monthly" as const),
       priority: path === "" ? 1 : 0.7,
     })),

@@ -14,28 +14,47 @@ function ContourField() {
     >
       <defs>
         <linearGradient id="contour-blue" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#006aea" stopOpacity="0.0" />
-          <stop offset="40%" stopColor="#006aea" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#006aea" stopOpacity="0.0" />
+          <stop offset="0%" stopColor="#006aea" stopOpacity="0.15" />
+          <stop offset="40%" stopColor="#4da3ff" stopOpacity="0.95" />
+          <stop offset="100%" stopColor="#006aea" stopOpacity="0.15" />
         </linearGradient>
         <linearGradient id="contour-pink" x1="1" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#ff2e9c" stopOpacity="0.0" />
-          <stop offset="50%" stopColor="#ff2e9c" stopOpacity="0.45" />
-          <stop offset="100%" stopColor="#ff2e9c" stopOpacity="0.0" />
+          <stop offset="0%" stopColor="#ff2e9c" stopOpacity="0.1" />
+          <stop offset="50%" stopColor="#ff2e9c" stopOpacity="0.7" />
+          <stop offset="100%" stopColor="#ff2e9c" stopOpacity="0.1" />
         </linearGradient>
+        <radialGradient id="pink-shade" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#ff2e9c" stopOpacity="0.28" />
+          <stop offset="55%" stopColor="#ff2e9c" stopOpacity="0.08" />
+          <stop offset="100%" stopColor="#ff2e9c" stopOpacity="0" />
+        </radialGradient>
         <filter id="contour-soft" x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur stdDeviation="1.2" />
+          <feGaussianBlur stdDeviation="1.1" />
+        </filter>
+        <filter id="shade-blur" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="28" />
         </filter>
       </defs>
 
-      <g fill="none" strokeWidth="1.25" filter="url(#contour-soft)">
+      <ellipse cx="480" cy="280" rx="340" ry="180" fill="url(#pink-shade)" filter="url(#shade-blur)">
+        <animate attributeName="cx" dur="16s" repeatCount="indefinite" values="480;980;480" />
+        <animate attributeName="cy" dur="20s" repeatCount="indefinite" values="280;420;280" />
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.55;0.9;0.55" />
+      </ellipse>
+      <ellipse cx="980" cy="460" rx="280" ry="150" fill="url(#pink-shade)" filter="url(#shade-blur)">
+        <animate attributeName="cx" dur="18s" repeatCount="indefinite" values="980;520;980" />
+        <animate attributeName="cy" dur="22s" repeatCount="indefinite" values="460;300;460" />
+        <animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0.4;0.75;0.4" />
+      </ellipse>
+
+      <g fill="none" strokeWidth="1.8" filter="url(#contour-soft)">
         <path stroke="url(#contour-blue)" d="M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160">
           <animate attributeName="d" dur="18s" repeatCount="indefinite"
             values="M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160;
                     M-40 210 C 240 90, 440 230, 700 170 S 1140 110, 1500 190;
                     M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160" />
         </path>
-        <path stroke="url(#contour-blue)" opacity="0.7" d="M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270">
+        <path stroke="url(#contour-blue)" d="M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270">
           <animate attributeName="d" dur="22s" repeatCount="indefinite"
             values="M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270;
                     M-60 250 C 180 280, 480 320, 760 240 S 1200 220, 1520 300;
@@ -47,19 +66,19 @@ function ContourField() {
                     M-20 390 C 240 380, 500 460, 820 360 S 1180 360, 1480 430;
                     M-20 420 C 260 340, 520 500, 800 410 S 1160 320, 1480 400" />
         </path>
-        <path stroke="url(#contour-blue)" opacity="0.55" d="M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520">
+        <path stroke="url(#contour-blue)" opacity="0.85" d="M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520">
           <animate attributeName="d" dur="26s" repeatCount="indefinite"
             values="M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520;
                     M-80 490 C 200 520, 500 560, 800 470 S 1220 480, 1540 550;
                     M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520" />
         </path>
-        <path stroke="url(#contour-pink)" opacity="0.6" d="M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100">
+        <path stroke="url(#contour-pink)" opacity="0.8" d="M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100">
           <animate attributeName="d" dur="24s" repeatCount="indefinite"
             values="M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100;
                     M40 170 C 280 140, 540 100, 840 180 S 1200 180, 1460 130;
                     M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100" />
         </path>
-        <path stroke="url(#contour-blue)" opacity="0.4" d="M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630">
+        <path stroke="url(#contour-blue)" opacity="0.7" d="M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630">
           <animate attributeName="d" dur="28s" repeatCount="indefinite"
             values="M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630;
                     M-40 590 C 260 620, 540 640, 860 570 S 1260 590, 1500 660;

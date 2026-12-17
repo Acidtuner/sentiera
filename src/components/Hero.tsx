@@ -3,7 +3,72 @@
 import React from "react";
 import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
-import PrismaticLiquidGlassCard from "@/components/PrismaticLiquidGlass";
+
+function ContourField() {
+  return (
+    <svg
+      className="pointer-events-none absolute inset-0 z-0 h-full w-full"
+      viewBox="0 0 1440 720"
+      preserveAspectRatio="xMidYMid slice"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id="contour-blue" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#006aea" stopOpacity="0.0" />
+          <stop offset="40%" stopColor="#006aea" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#006aea" stopOpacity="0.0" />
+        </linearGradient>
+        <linearGradient id="contour-pink" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#ff2e9c" stopOpacity="0.0" />
+          <stop offset="50%" stopColor="#ff2e9c" stopOpacity="0.45" />
+          <stop offset="100%" stopColor="#ff2e9c" stopOpacity="0.0" />
+        </linearGradient>
+        <filter id="contour-soft" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="1.2" />
+        </filter>
+      </defs>
+
+      <g fill="none" strokeWidth="1.25" filter="url(#contour-soft)">
+        <path stroke="url(#contour-blue)" d="M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160">
+          <animate attributeName="d" dur="18s" repeatCount="indefinite"
+            values="M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160;
+                    M-40 210 C 240 90, 440 230, 700 170 S 1140 110, 1500 190;
+                    M-40 180 C 220 120, 420 260, 680 200 S 1120 80, 1500 160" />
+        </path>
+        <path stroke="url(#contour-blue)" opacity="0.7" d="M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270">
+          <animate attributeName="d" dur="22s" repeatCount="indefinite"
+            values="M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270;
+                    M-60 250 C 180 280, 480 320, 760 240 S 1200 220, 1520 300;
+                    M-60 280 C 200 220, 460 360, 740 290 S 1180 180, 1520 270" />
+        </path>
+        <path stroke="url(#contour-pink)" d="M-20 420 C 260 340, 520 500, 800 410 S 1160 320, 1480 400">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite"
+            values="M-20 420 C 260 340, 520 500, 800 410 S 1160 320, 1480 400;
+                    M-20 390 C 240 380, 500 460, 820 360 S 1180 360, 1480 430;
+                    M-20 420 C 260 340, 520 500, 800 410 S 1160 320, 1480 400" />
+        </path>
+        <path stroke="url(#contour-blue)" opacity="0.55" d="M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520">
+          <animate attributeName="d" dur="26s" repeatCount="indefinite"
+            values="M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520;
+                    M-80 490 C 200 520, 500 560, 800 470 S 1220 480, 1540 550;
+                    M-80 520 C 180 460, 480 600, 780 510 S 1200 430, 1540 520" />
+        </path>
+        <path stroke="url(#contour-pink)" opacity="0.6" d="M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100">
+          <animate attributeName="d" dur="24s" repeatCount="indefinite"
+            values="M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100;
+                    M40 170 C 280 140, 540 100, 840 180 S 1200 180, 1460 130;
+                    M40 140 C 300 200, 560 60, 860 150 S 1220 220, 1460 100" />
+        </path>
+        <path stroke="url(#contour-blue)" opacity="0.4" d="M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630">
+          <animate attributeName="d" dur="28s" repeatCount="indefinite"
+            values="M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630;
+                    M-40 590 C 260 620, 540 640, 860 570 S 1260 590, 1500 660;
+                    M-40 620 C 240 560, 520 680, 840 600 S 1240 540, 1500 630" />
+        </path>
+      </g>
+    </svg>
+  );
+}
 
 export default function Hero() {
   const containerVariants: Variants = {
@@ -18,15 +83,7 @@ export default function Hero() {
 
   return (
     <section className="relative overflow-hidden bg-[#0b1220] pt-24 pb-20 sm:pt-32 sm:pb-28 lg:pt-36 lg:pb-32 border-b border-white/10">
-      <PrismaticLiquidGlassCard className="z-0" colorC="#0b1220" colorA="#006aea" colorB="#ff2e9c" />
-      <div
-        className="pointer-events-none absolute inset-0 z-[1]"
-        aria-hidden="true"
-        style={{
-          backgroundImage:
-            "linear-gradient(180deg, rgba(11,18,32,0.35) 0%, rgba(11,18,32,0.15) 40%, rgba(11,18,32,0.45) 100%)",
-        }}
-      />
+      <ContourField />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8 isolate">
         <motion.div variants={containerVariants} initial="hidden" animate="visible" className="flex flex-col items-center text-center">

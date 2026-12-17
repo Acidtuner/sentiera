@@ -22,7 +22,6 @@ const NAV_ITEMS: NavItem[] = [
     href: "/products",
     children: [
       { label: "Sourza", href: "/products/sourza", note: "B2B procurement" },
-      { label: "Cortex", href: "/cortex", note: "AI visibility" },
     ],
   },
   { id: "04", label: "Resources", href: "/resources" },
@@ -32,11 +31,7 @@ const NAV_ITEMS: NavItem[] = [
 function isActive(pathname: string, item: NavItem) {
   if (item.href === "/") return pathname === "/";
   if (item.children) {
-    return (
-      pathname === item.href ||
-      pathname.startsWith("/products") ||
-      pathname.startsWith("/cortex")
-    );
+    return pathname === item.href || pathname.startsWith("/products");
   }
   return pathname === item.href || pathname.startsWith(item.href + "/");
 }
@@ -129,15 +124,7 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="hidden sm:flex items-center gap-5">
-          <Link href="/cortex" className="group relative inline-flex items-center gap-2 overflow-hidden rounded-sm bg-tech-blue px-4 py-2 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-tech-button transition-all duration-200 hover:bg-tech-blue-600 hover:shadow-accent-glow active:scale-[0.98]">
-            <span>Run diagnostic</span>
-            <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
-          </Link>
-        </div>
-
         <div className="flex lg:hidden items-center gap-3">
-          <Link href="/cortex" className="rounded-sm bg-tech-blue px-3 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-white">Cortex</Link>
           <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-sm border border-hairline p-1 text-slate-900" aria-label="Toggle navigation menu" aria-expanded={mobileMenuOpen}>
             <motion.span animate={mobileMenuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} className="h-[1.5px] w-5 bg-slate-900 origin-center" />
             <motion.span animate={mobileMenuOpen ? { opacity: 0 } : { opacity: 1 }} className="h-[1.5px] w-5 bg-slate-900" />

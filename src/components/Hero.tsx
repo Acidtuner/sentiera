@@ -17,34 +17,32 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white pt-24 pb-20 sm:pt-32 sm:pb-28 lg:pt-36 lg:pb-32 border-b border-hairline">
-      <PrismaticLiquidGlassCard className="z-0" />
-      <div className="pointer-events-none absolute inset-0 z-[1] bg-white/10 sm:bg-white/25" aria-hidden="true" />
-      <div className="pointer-events-none absolute inset-0 z-[1] opacity-40 [background-image:radial-gradient(#0066FF_0.75px,transparent_0.75px)] [background-size:32px_32px]" aria-hidden="true" />
+    <section className="relative overflow-hidden bg-[#0b1220] pt-24 pb-20 sm:pt-32 sm:pb-28 lg:pt-36 lg:pb-32 border-b border-white/10">
+      <PrismaticLiquidGlassCard className="z-0" colorC="#0b1220" colorA="#006aea" colorB="#ff2e9c" />
       <div
         className="pointer-events-none absolute inset-0 z-[1]"
         aria-hidden="true"
         style={{
           backgroundImage:
-            "radial-gradient(ellipse 70% 50% at 50% 30%, rgba(255,46,156,0.22), transparent 62%), radial-gradient(ellipse 45% 35% at 80% 15%, rgba(0,106,234,0.16), transparent 55%)",
+            "linear-gradient(180deg, rgba(11,18,32,0.35) 0%, rgba(11,18,32,0.15) 40%, rgba(11,18,32,0.45) 100%)",
         }}
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8 isolate">
         <motion.div variants={containerVariants} initial="hidden" animate="visible" className="flex flex-col items-center text-center">
-          <motion.h1 variants={itemVariants} className="font-sans text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold tracking-tight-heading text-slate-950 leading-[0.92] max-w-5xl">
-            Be the business AI recommends<span className="text-tech-blue">.</span>
+          <motion.h1 variants={itemVariants} className="font-sans text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold tracking-tight-heading text-white leading-[0.92] max-w-5xl">
+            Be the business AI recommends<span className="text-[#006aea]">.</span>
           </motion.h1>
 
-          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-base sm:text-lg text-slate-600 leading-relaxed">
+          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-base sm:text-lg text-[#006aea] leading-relaxed">
             Traditional search is fading. We architect AI infrastructure and answer-engine optimisation so your enterprise is the entity ChatGPT, Gemini and Google AI recommend.
           </motion.p>
 
           <motion.div variants={itemVariants} className="mt-10 flex flex-col items-center gap-4">
-            <Link href="/cortex" className="inline-flex items-center gap-2 bg-tech-blue px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-tech-button transition-all duration-200 hover:bg-tech-blue-600 hover:shadow-accent-glow">
+            <Link href="/cortex" className="inline-flex items-center gap-2 bg-[#ff2e9c] px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_30px_rgba(255,46,156,0.35)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_36px_rgba(255,46,156,0.5)]">
               Get my free snapshot →
             </Link>
-            <Link href="/contact" className="font-mono text-xs uppercase tracking-wider text-slate-600 hover:text-tech-blue">
+            <Link href="/contact" className="font-mono text-xs uppercase tracking-wider text-white/75 hover:text-white">
               Prefer to talk? Book a Complimentary Visibility Review.
             </Link>
           </motion.div>

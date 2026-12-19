@@ -68,6 +68,15 @@ export default function Home() {
               </p>
               <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-tech-blue">About the retainer →</span>
             </Link>
+            <Link href="/use-cases" className="group md:col-span-2 bg-white p-8 sm:p-12 border-t border-slate-300 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+              <div className="max-w-3xl">
+                <h3 className="font-sans text-2xl font-bold text-slate-950">B2B use cases across Dubai and Abu Dhabi</h3>
+                <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
+                  From industrial specs buried in PDFs to trade-show campaigns and custom AI assistants, see the exact buyer situations we work on, what we build, and how progress is tracked.
+                </p>
+              </div>
+              <span className="shrink-0 font-mono text-xs uppercase tracking-wider text-tech-blue">Explore use cases →</span>
+            </Link>
           </div>
         </div>
       </section>

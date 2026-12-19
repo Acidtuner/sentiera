@@ -4,6 +4,20 @@ import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import ResourcesCarousel from "@/components/ResourcesCarousel";
 import TopographicDrift from "@/components/TopographicDrift";
+import { resources } from "@/lib/resources";
+
+const latestCarouselArticles = resources
+  .filter((article): article is typeof article & { image: string } => Boolean(article.image))
+  .slice(0, 4)
+  .map(({ slug, title, excerpt, date, readTime, image, imageAlt }) => ({
+    slug,
+    title,
+    excerpt,
+    date,
+    readTime,
+    image,
+    imageAlt,
+  }));
 
 export const metadata: Metadata = {
   title: "The intelligence pathway | Sentiera Technologies Limited",
@@ -81,7 +95,7 @@ export default function Home() {
         </div>
       </section>
 
-      <ResourcesCarousel />
+      <ResourcesCarousel articles={latestCarouselArticles} />
 
       <section className="relative overflow-hidden bg-slate-950 text-white py-20 sm:py-28 border-b border-slate-800">
         <TopographicDrift />
@@ -96,7 +110,7 @@ export default function Home() {
             Sentiera does not only consult. We engineer proprietary platforms.
           </p>
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Link href="/products/sourza" className="group border border-white/15 bg-slate-950/55 p-8 backdrop-blur-sm hover:border-accent/40 transition-colors">
+            <Link href="/products/sourza" className="group border border-white/15 bg-slate-950/90 p-8 hover:border-accent/40 transition-colors">
               <div className="flex items-center justify-between">
                 <h3 className="font-sans text-2xl font-bold">Sourza</h3>
                 <span className="font-mono text-[10px] uppercase tracking-wider text-accent">Active / scaling</span>
@@ -106,7 +120,7 @@ export default function Home() {
               </p>
               <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-white group-hover:text-accent">View Sourza →</span>
             </Link>
-            <Link href="/cortex" className="group border border-white/15 bg-slate-950/55 p-8 backdrop-blur-sm hover:border-tech-blue/40 transition-colors">
+            <Link href="/cortex" className="group border border-white/15 bg-slate-950/90 p-8 hover:border-tech-blue/40 transition-colors">
               <div className="flex items-center justify-between">
                 <h3 className="font-sans text-2xl font-bold">Cortex</h3>
                 <span className="font-mono text-[10px] uppercase tracking-wider text-tech-blue">Live diagnostic</span>

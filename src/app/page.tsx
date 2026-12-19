@@ -12,37 +12,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const entities = [
-  { src: "/clients/nidec.svg", alt: "Nidec" },
-  { src: "/clients/murata.svg", alt: "Murata" },
-  { src: "/clients/tdps.svg", alt: "TD Power Systems" },
-  { src: "/clients/genpact.svg", alt: "Genpact" },
-  { src: "/clients/kubtec.svg", alt: "Kubtec" },
-];
-
 export default function Home() {
   return (
     <div className="relative">
       <Hero />
-
-      <section className="relative border-b border-hairline bg-white/80 py-12 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-6">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            <span>Trusted entities</span>
-          </div>
-          <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-6">
-            {entities.map((entity) => (
-              <img
-                key={entity.alt}
-                src={entity.src}
-                alt={entity.alt}
-                className="h-16 w-auto max-w-[280px] object-contain sm:h-20"
-              />
-            ))}
-          </div>
-        </div>
-      </section>
 
       <section className="relative border-b border-hairline bg-white/70 py-20 sm:py-28">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">

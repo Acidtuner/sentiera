@@ -3,26 +3,31 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { resources } from "@/lib/resources";
 
-// Only articles with a hero image feature on the homepage carousel.
-const LATEST = resources
-  .filter((article): article is typeof article & { image: string } => Boolean(article.image))
-  .slice(0, 4);
+export interface CarouselArticle {
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  readTime: string;
+  image: string;
+  imageAlt?: string;
+}
 
-export default function ResourcesCarousel() {
+export default function ResourcesCarousel({ articles }: { articles: CarouselArticle[] }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    if (paused) return;
+    if (paused || articles.length <= 1) return;
     const id = window.setInterval(() => {
-      setIndex((current) => (current + 1) % LATEST.length);
+      setIndex((current) => (current + 1) % articles.length);
     }, 6000);
     return () => window.clearInterval(id);
-  }, [paused]);
+  }, [paused, articles.length]);
 
-  const article = LATEST[index];
+  const article = articles[index];
+  if (!article) return null;
 
   return (
     <section
@@ -64,8 +69,10 @@ export default function ResourcesCarousel() {
                 src={article.image}
                 alt={article.imageAlt ?? article.title}
                 fill
+                loading="lazy"
+                quality={75}
                 className="object-cover"
-                sizes="(min-width: 1024px) 60vw, 100vw"
+                sizes="(min-width: 1024px) 720px, (min-width: 640px) 90vw, 100vw"
               />
             </div>
             <div className="p-6 sm:p-8">
@@ -82,7 +89,7 @@ export default function ResourcesCarousel() {
 
           <div className="lg:col-span-4 flex flex-col justify-between gap-4">
             <div className="grid grid-cols-1 gap-3">
-              {LATEST.map((item, itemIndex) => (
+              {articles.map((item, itemIndex) => (
                 <button
                   key={item.slug}
                   type="button"
@@ -92,7 +99,15 @@ export default function ResourcesCarousel() {
                   }`}
                 >
                   <div className="relative h-14 w-20 flex-shrink-0 overflow-hidden bg-slate-100">
-                    <Image src={item.image} alt="" fill className="object-cover" sizes="80px" />
+                    <Image
+                      src={item.image}
+                      alt=""
+                      fill
+                      loading="lazy"
+                      quality={70}
+                      className="object-cover"
+                      sizes="80px"
+                    />
                   </div>
                   <span className="font-sans text-sm font-medium text-slate-800 line-clamp-2">{item.title}</span>
                 </button>
@@ -100,12 +115,12 @@ export default function ResourcesCarousel() {
             </div>
             <div className="flex items-center justify-between">
               <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                {String(index + 1).padStart(2, "0")} / {String(LATEST.length).padStart(2, "0")}
+                {String(index + 1).padStart(2, "0")} / {String(articles.length).padStart(2, "0")}
               </span>
               <div className="flex gap-2">
                 <button
                   type="button"
-                  onClick={() => setIndex((current) => (current - 1 + LATEST.length) % LATEST.length)}
+                  onClick={() => setIndex((current) => (current - 1 + articles.length) % articles.length)}
                   className="h-9 w-9 border border-hairline font-mono text-sm hover:border-accent/40"
                   aria-label="Previous article"
                 >
@@ -113,7 +128,7 @@ export default function ResourcesCarousel() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setIndex((current) => (current + 1) % LATEST.length)}
+                  onClick={() => setIndex((current) => (current + 1) % articles.length)}
                   className="h-9 w-9 border border-hairline font-mono text-sm hover:border-accent/40"
                   aria-label="Next article"
                 >

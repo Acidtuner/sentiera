@@ -248,7 +248,7 @@ export default function UseCasesPage() {
               <h1 className="font-sans text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight-heading text-white leading-[0.98]">
                 Six B2B situations. One repeatable method<span className="text-[#006aea]">.</span>
               </h1>
-              <p className="mt-7 max-w-2xl font-sans text-base sm:text-lg text-slate-300 leading-relaxed">
+              <p className="mt-7 max-w-2xl font-sans text-base sm:text-lg font-medium text-white leading-relaxed">
                 Buyers in Dubai and Abu Dhabi increasingly shortlist suppliers through Google, ChatGPT, and Gemini before they ever fill out a contact form. Instead of cherry-picked before-and-after numbers, these use cases show the exact buyer situations we work on, what our team builds, and how progress is tracked.
               </p>
               <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4">

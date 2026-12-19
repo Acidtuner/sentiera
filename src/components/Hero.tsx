@@ -110,7 +110,7 @@ export default function Hero() {
             Be the business AI recommends<span className="text-[#006aea]">.</span>
           </motion.h1>
 
-          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-base sm:text-lg text-[#006aea] leading-relaxed">
+          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-base sm:text-lg font-medium text-white leading-relaxed">
             Traditional search is fading. We architect AI infrastructure and answer-engine optimisation so your enterprise is the entity ChatGPT, Gemini and Google AI recommend.
           </motion.p>
 

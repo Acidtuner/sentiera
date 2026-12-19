@@ -15,6 +15,7 @@ const staticRoutes: [string, string, number][] = [
   ["/aeo-agency-abu-dhabi", GO_LIVE, 0.8],
   ["/ai-visibility-retainer-gcc", GO_LIVE, 0.8],
   ["/free-ai-visibility-checker", GO_LIVE, 0.7],
+  ["/use-cases", "2026-12-19", 0.8],
   ["/resources", GO_LIVE, 0.7],
   ["/contact", PREVIOUS, 0.7],
   ["/privacy", PREVIOUS, 0.7],

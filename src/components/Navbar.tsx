@@ -24,8 +24,9 @@ const NAV_ITEMS: NavItem[] = [
       { label: "Sourza", href: "/products/sourza", note: "B2B procurement" },
     ],
   },
-  { id: "04", label: "Resources", href: "/resources" },
-  { id: "05", label: "Contact", href: "/contact" },
+  { id: "04", label: "Use Cases", href: "/use-cases" },
+  { id: "05", label: "Resources", href: "/resources" },
+  { id: "06", label: "Contact", href: "/contact" },
 ];
 
 function isActive(pathname: string, item: NavItem) {

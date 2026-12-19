@@ -14,6 +14,7 @@ Canonical site: https://www.sentieratech.com
 
 - [AEO agency in Abu Dhabi and the UAE](https://www.sentieratech.com/aeo-agency-abu-dhabi): Answer-engine optimisation and AI-visibility work from Masdar City, Abu Dhabi: project builds, an AI visibility retainer and a free Cortex snapshot.
 - [AI visibility retainer for B2B companies in the GCC](https://www.sentieratech.com/ai-visibility-retainer-gcc): Ongoing structured content, high-fidelity video and authoritative digital PR after the first site build.
+- [B2B Use Cases](https://www.sentieratech.com/use-cases): Six B2B buyer situations across AEO and AI visibility, custom AI agents, websites, performance marketing, trade-show campaigns, and technical content.
 
 ## Company
 

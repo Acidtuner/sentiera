@@ -110,12 +110,12 @@ export default function Hero() {
             Be the business AI recommends<span className="text-[#006aea]">.</span>
           </motion.h1>
 
-          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-base sm:text-lg font-medium text-white leading-relaxed">
+          <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-lg sm:text-xl font-medium text-white leading-relaxed">
             Traditional search is fading. We architect AI infrastructure and answer-engine optimisation so your enterprise is the entity ChatGPT, Gemini and Google AI recommend.
           </motion.p>
 
           <motion.div variants={itemVariants} className="mt-10 flex flex-col items-center gap-4">
-            <Link href="/cortex" className="inline-flex items-center gap-2 bg-[#ff2e9c] px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_30px_rgba(255,46,156,0.35)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_36px_rgba(255,46,156,0.5)]">
+            <Link href="/cortex" className="inline-flex items-center gap-2 bg-[#006aea] px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_30px_rgba(0,106,234,0.35)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_36px_rgba(0,106,234,0.5)]">
               Get my free snapshot →
             </Link>
             <Link href="/contact" className="font-mono text-xs uppercase tracking-wider text-white/75 hover:text-white">

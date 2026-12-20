@@ -587,7 +587,7 @@ export const resources: ResourceArticle[] = [
       {
         heading: "What does this look like in practice?",
         paragraphs: [
-          "Our team in Bangalore used storyboard software for video work. It did what it promised: it gave us a place to build storyboards. But every frame still depended on a person filling it in.",
+          "Our team used storyboard software for video work. It did what it promised: it gave us a place to build storyboards. But every frame still depended on a person filling it in.",
           "So we replaced it with a workflow on a self-hosted automation platform, run by specialised AI agents. Each agent handles one step:",
         ],
         list: [
@@ -780,8 +780,8 @@ export const resources: ResourceArticle[] = [
     paragraphs: [
       "As the urgency to adapt to Answer Engine Optimisation grows, many enterprise brands fall into an execution gap. Local marketing agencies often fail at AI integration because they lack the engineering talent required to build structured data architectures. Pure offshore development shops often fail because they lack the strategic context and boardroom presence needed to align technology with enterprise goals.",
       "Sentiera Technologies Limited was built to close that gap. We operate as a consultancy with its own production floor, pairing strategy with technical scale.",
-      "Enterprise architecture, boardroom strategy and client advisory are led from our headquarters in Masdar City, Abu Dhabi. The heavy lifting — AI infrastructure, web deployment and high-volume structured content — is driven by our dedicated technical hub in Bangalore.",
-      "Clients receive strategic alignment in the UAE, backed by the engineering required to rebuild their digital ecosystems for the AI era.",
+      "From our base in Masdar City, Abu Dhabi, we bring enterprise architecture, client advisory, AI infrastructure, web deployment and structured content together in one team.",
+      "Clients work with the people who plan the work and the people who build it, so strategy and engineering stay aligned while their digital ecosystems are rebuilt for the AI era.",
     ],
   },
   {
@@ -799,7 +799,7 @@ export const resources: ResourceArticle[] = [
       "Today, B2B buyers and consumers do not search to browse. They ask to receive. Platforms such as ChatGPT, Perplexity and Google AI Overviews read the web and synthesise a single answer. The journey often ends before a link is clicked.",
       "For enterprise brands, this is a tangible threat. If your brand is not cited by the AI, you effectively do not exist to that market. This is the shift from search engine optimisation to answer engine optimisation.",
       "To stay visible in this landscape, the digital infrastructure has to change. Fragmented, visually heavy websites are hard for models to read. AI systems need clear semantic markup, structured data and dense entity relationships.",
-      "Sentiera Technologies Limited bridges this gap. Strategic leadership and client architecture are led from Masdar City. Technical execution, custom model integration and high-volume content are driven by our dedicated hub in Bangalore.",
+      "Sentiera Technologies Limited bridges this gap. From Masdar City, Abu Dhabi, we handle client architecture, technical execution, custom model integration and high-volume content as one team.",
       "Sourza, our proprietary autonomous B2B procurement platform, is proof of what is possible. We do not only advise on AI. We build the digital infrastructure that enables it.",
       "Do not let your brand be rendered invisible. Architect the intelligence pathway with Sentiera, and be the business AI recommends.",
     ],

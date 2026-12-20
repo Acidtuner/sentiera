@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Sentiera | Masdar City, Abu Dhabi",
   description:
-    "Sentiera Technologies Limited is an AI-native venture studio in Masdar City. Strategy in Abu Dhabi. Engineering and production in Bangalore.",
+    "Sentiera Technologies Limited is an AI-native venture studio based in Masdar City, Abu Dhabi, serving businesses across the UAE and the GCC.",
   alternates: { canonical: "/about" },
 };
 
@@ -76,24 +76,24 @@ export default function About() {
             <span>How we work</span>
           </div>
           <h2 className="font-sans text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight-heading text-slate-950 max-w-3xl">
-            The hybrid execution model.
+            One team, from strategy to delivery.
           </h2>
           <p className="mt-5 max-w-2xl font-sans text-base sm:text-lg text-slate-700 leading-relaxed">
-            Complex AI work needs both strategy and technical execution. Sentiera runs as a consultancy with its own production floor.
+            Complex AI work needs both clear thinking and careful engineering. We bring both together in one team, based in Masdar City, Abu Dhabi.
           </p>
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 border border-slate-300">
             <div className="bg-white p-8 sm:p-10 border-b md:border-b-0 md:border-r border-slate-300">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Masdar City, UAE</span>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Strategy</span>
               <h3 className="mt-6 font-sans text-2xl font-bold text-slate-950">Strategic leadership</h3>
               <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
-                Enterprise architecture, boardroom strategy and client advisory are led from our headquarters in Abu Dhabi.
+                Enterprise architecture, boardroom strategy and client advisory, agreed directly with your leadership team.
               </p>
             </div>
             <div className="bg-white p-8 sm:p-10">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Bangalore, India</span>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-slate-400 border border-slate-200 px-2 py-0.5">Build</span>
               <h3 className="mt-6 font-sans text-2xl font-bold text-slate-950">Engineering and production</h3>
               <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
-                AI infrastructure, web deployment and structured content are handled by our dedicated technical hub in Bangalore. Scale without the overhead of a traditional local agency.
+                AI infrastructure, web deployment and structured content, built to the same standard we set for our own products.
               </p>
             </div>
           </div>

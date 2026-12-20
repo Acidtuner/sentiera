@@ -107,21 +107,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative border-b border-hairline bg-white/70 py-20 sm:py-28">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-4">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            <span>Delivery</span>
-          </div>
-          <h2 className="font-sans text-4xl sm:text-5xl font-bold tracking-tight-heading text-slate-950">
-            Abu Dhabi strategy. Bangalore execution.
-          </h2>
-          <p className="mt-6 font-sans text-base sm:text-lg text-slate-700 leading-relaxed">
-            Operating from Masdar City Free Zone, our strategic leadership partners directly with your boardroom. Execution is handled by a dedicated engineering and design facility in Bangalore. Enterprise-grade output, without the overhead of a bloated agency.
-          </p>
-        </div>
-      </section>
-
       <section className="relative bg-white/70 py-20 sm:py-28">
         <div className="mx-auto max-w-3xl px-6 lg:px-8 text-center">
           <h2 className="font-sans text-4xl sm:text-5xl font-bold tracking-tight-heading text-slate-950">Initiate the pathway.</h2>

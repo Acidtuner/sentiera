@@ -2,7 +2,7 @@
 # Stay on the AI shortlist, month after month
 [[subhead|Ongoing AI visibility for GCC B2B brands]]
 
-An AI visibility retainer for B2B companies in the GCC is an ongoing engagement, after the first site build, that keeps a brand's public pages and the coverage around it current so ChatGPT, Gemini and Google AI have clear, up-to-date facts to draw on. At Sentiera Technologies Limited, based in Masdar City Free Zone, Abu Dhabi, that retainer is ongoing structured content, high-fidelity video and authoritative digital PR. It follows a project build that reworks the site so AI systems can read and cite it, and it does not guarantee that an assistant will name or recommend the brand. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore.
+An AI visibility retainer for B2B companies in the GCC is an ongoing engagement, after the first site build, that keeps a brand's public pages and the coverage around it current so ChatGPT, Gemini and Google AI have clear, up-to-date facts to draw on. At Sentiera Technologies Limited, based in Masdar City Free Zone, Abu Dhabi, that retainer is ongoing structured content, high-fidelity video and authoritative digital PR. It follows a project build that reworks the site so AI systems can read and cite it, and it does not guarantee that an assistant will name or recommend the brand.
 
 [[button-primary|Book a Complimentary Visibility Review|/contact]]
 [[button-secondary|Get a free Cortex snapshot|/cortex]]
@@ -19,7 +19,7 @@ The retainer is not a promise that ChatGPT, Gemini or Google AI will name you ea
 
 ## Who it is for
 
-This retainer is aimed at B2B and other high-value businesses in the UAE and the wider GCC whose buyers already use AI assistants to discover suppliers. Strategic leadership is from our headquarters in Abu Dhabi.
+This retainer is aimed at B2B and other high-value businesses in the UAE and the wider GCC whose buyers already use AI assistants to discover suppliers. We work with them from our headquarters in Masdar City, Abu Dhabi.
 
 It is a better fit once the site itself can be read and cited. If the answers already get your offer wrong, or leave out basic facts, the first job is usually the project build, not a retainer on top of unclear pages.
 
@@ -40,7 +40,7 @@ Related reading: [Why doesn't ChatGPT mention my company?](/resources/why-chatgp
 
 ### Do you offer an AI visibility retainer for B2B companies in the GCC?
 
-Yes. After the first build, Sentiera's AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. It does not guarantee mentions, citations or leads.
+Yes. After the first build, Sentiera's AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. It does not guarantee mentions, citations or leads.
 
 ### What is the difference between the project build and the retainer?
 

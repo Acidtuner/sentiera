@@ -1,6 +1,6 @@
 # Sentiera Technologies Limited
 
-> Masdar City AI venture studio. We build proprietary AI infrastructure and help GCC enterprises stay visible in AI answers. Strategy in Abu Dhabi. Engineering in Bangalore.
+> Masdar City AI venture studio. We build proprietary AI infrastructure and help GCC enterprises stay visible in AI answers.
 
 Canonical site: https://www.sentieratech.com
 
@@ -18,7 +18,7 @@ Canonical site: https://www.sentieratech.com
 
 ## Company
 
-- [About](https://www.sentieratech.com/about): Vision, mission, hybrid model, founder note.
+- [About](https://www.sentieratech.com/about): Vision, mission, how we work, founder note.
 - [Contact](https://www.sentieratech.com/contact): Book a 45-minute visibility review. hello@sentieratech.com
 
 ## Resources

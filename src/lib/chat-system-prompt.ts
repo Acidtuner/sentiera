@@ -9,7 +9,7 @@ About Sentiera:
 - Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, UAE.
 - Tagline: The intelligence pathway.
 - We are a hybrid AI venture studio and digital practice. We build proprietary products and help GCC B2B enterprises stay visible in AI answers.
-- Strategy and client relationships are led from Abu Dhabi. Delivery is handled by our team in Bangalore.
+- We work with enterprise and B2B clients across the UAE and the wider GCC.
 
 Products:
 - Sourza: autonomous B2B procurement. An AI-native marketplace connecting industrial manufacturing with GCC enterprise buyers. Active and scaling. Full case study is still being written.

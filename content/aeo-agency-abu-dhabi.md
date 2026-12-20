@@ -1,7 +1,7 @@
 [[eyebrow|AEO agency · Abu Dhabi]]
 # AEO agency in Abu Dhabi and the UAE
 
-Sentiera Technologies Limited is an answer-engine optimisation (AEO) and AI-visibility firm based in Masdar City Free Zone, Abu Dhabi. We help enterprise and other high-value businesses in the UAE and the wider GCC become easier for ChatGPT, Gemini and Google AI to understand, cite and recommend, through a project build that reworks site content for machine readability, an ongoing AI visibility retainer, and Cortex, a free diagnostic snapshot of how clearly public pages state who you are and what you offer. Strategy and client advisory are led from Abu Dhabi; engineering and production are delivered from Bangalore. None of this work guarantees that an AI assistant will name or recommend a brand.
+Sentiera Technologies Limited is an answer-engine optimisation (AEO) and AI-visibility firm based in Masdar City Free Zone, Abu Dhabi. We help enterprise and other high-value businesses in the UAE and the wider GCC become easier for ChatGPT, Gemini and Google AI to understand, cite and recommend, through a project build that reworks site content for machine readability, an ongoing AI visibility retainer, and Cortex, a free diagnostic snapshot of how clearly public pages state who you are and what you offer. None of this work guarantees that an AI assistant will name or recommend a brand.
 
 [[button-primary|Book a Complimentary Visibility Review|/contact]]
 [[button-secondary|Get a free Cortex snapshot|/cortex]]
@@ -20,7 +20,7 @@ A lighter first step is the free [Cortex snapshot](/cortex). If you would rather
 
 ## Who it is for
 
-This work is aimed at enterprise and other high-value businesses, including B2B firms, whose customers already use AI assistants and answer engines to discover suppliers. We work with brands in the UAE and the wider GCC, with strategic leadership from our headquarters in Abu Dhabi.
+This work is aimed at enterprise and other high-value businesses, including B2B firms, whose customers already use AI assistants and answer engines to discover suppliers. We work with brands in the UAE and the wider GCC, from our headquarters in Masdar City, Abu Dhabi.
 
 ## How engagements work
 
@@ -31,9 +31,9 @@ This work is aimed at enterprise and other high-value businesses, including B2B 
 
 To start a conversation, use the [contact form](/contact) or email [hello@sentieratech.com](mailto:hello@sentieratech.com). Telephone and WhatsApp: +971 58 573 7464.
 
-## Abu Dhabi strategy, Bangalore execution
+## Based in Masdar City, Abu Dhabi
 
-Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, United Arab Emirates. Enterprise architecture, boardroom strategy and client advisory are led from Abu Dhabi. AI infrastructure, web deployment and structured content are handled by our dedicated technical hub in Bangalore. We describe this as enterprise-grade output without the overhead of a traditional local agency.
+Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, United Arab Emirates, and works with businesses across the UAE and the wider GCC. We handle enterprise architecture, AI infrastructure, web deployment and structured content as one team, so clients deal with the people who do the work.
 
 ## Cortex, a free AI visibility snapshot
 
@@ -58,7 +58,7 @@ Cortex is a diagnostic indicator. It does not guarantee rankings, citations or l
 
 ### Is there an AEO agency in Abu Dhabi and the UAE?
 
-Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work for enterprise and other high-value businesses in the UAE and the wider GCC. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. We do not claim to be the single "best" AEO agency in the UAE; that depends on the brand, the language and the questions you need answered.
+Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work for enterprise and other high-value businesses in the UAE and the wider GCC. We do not claim to be the single "best" AEO agency in the UAE; that depends on the brand, the language and the questions you need answered.
 
 ### Which agencies help brands in the UAE get recommended by ChatGPT?
 
@@ -86,7 +86,7 @@ For Google Search, Google describes optimising for generative AI features as sti
 
 ### Should we hire an AEO agency or build an in-house team in Dubai or Abu Dhabi?
 
-It depends on whether your team can already measure AI answers, rework content, and keep coverage elsewhere up to date, in the languages your buyers use. Sentiera can do that work as a project build and, if needed, a retainer, with strategy in Abu Dhabi and production in Bangalore. A Complimentary Visibility Review is the starting conversation if you want to talk through which of those routes fits.
+It depends on whether your team can already measure AI answers, rework content, and keep coverage elsewhere up to date, in the languages your buyers use. Sentiera can do that work as a project build and, if needed, a retainer, from our base in Masdar City, Abu Dhabi. A Complimentary Visibility Review is the starting conversation if you want to talk through which of those routes fits.
 
 ## Further reading
 

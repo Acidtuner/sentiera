@@ -30,7 +30,7 @@
           "name": "Gulf Cooperation Council"
         }
       ],
-      "description": "Project builds that rework a site so AI systems can read and cite it, an ongoing AI visibility retainer, and a free Cortex diagnostic snapshot, for enterprise and other high-value businesses in the UAE and the wider GCC. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. It does not guarantee that an AI assistant will name or recommend a brand."
+      "description": "Project builds that rework a site so AI systems can read and cite it, an ongoing AI visibility retainer, and a free Cortex diagnostic snapshot, for enterprise and other high-value businesses in the UAE and the wider GCC. It does not guarantee that an AI assistant will name or recommend a brand."
     },
     {
       "@type": "FAQPage",
@@ -41,7 +41,7 @@
           "name": "Is there an AEO agency in Abu Dhabi and the UAE?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work for enterprise and other high-value businesses in the UAE and the wider GCC. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. We do not claim to be the single \"best\" AEO agency in the UAE; that depends on the brand, the language and the questions you need answered."
+            "text": "Yes. Sentiera Technologies Limited is based in Masdar City Free Zone, Abu Dhabi, and offers answer-engine optimisation and AI-visibility work for enterprise and other high-value businesses in the UAE and the wider GCC. We do not claim to be the single \"best\" AEO agency in the UAE; that depends on the brand, the language and the questions you need answered."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Should we hire an AEO agency or build an in-house team in Dubai or Abu Dhabi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on whether your team can already measure AI answers, rework content, and keep coverage elsewhere up to date, in the languages your buyers use. Sentiera can do that work as a project build and, if needed, a retainer, with strategy in Abu Dhabi and production in Bangalore. A Complimentary Visibility Review is the starting conversation if you want to talk through which of those routes fits."
+            "text": "It depends on whether your team can already measure AI answers, rework content, and keep coverage elsewhere up to date, in the languages your buyers use. Sentiera can do that work as a project build and, if needed, a retainer, from our base in Masdar City, Abu Dhabi. A Complimentary Visibility Review is the starting conversation if you want to talk through which of those routes fits."
           }
         }
       ]

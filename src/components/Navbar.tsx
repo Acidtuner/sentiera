@@ -6,34 +6,48 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 
+interface NavChild {
+  label: string;
+  href: string;
+  note?: string;
+}
+
 interface NavItem {
   id: string;
   label: string;
   href: string;
-  children?: { label: string; href: string; note?: string }[];
+  children?: NavChild[];
 }
 
 const NAV_ITEMS: NavItem[] = [
   { id: "01", label: "Home", href: "/" },
-  { id: "02", label: "About Sentiera", href: "/about" },
-  { id: "03", label: "Services", href: "/services" },
   {
-    id: "04",
+    id: "02",
+    label: "Services",
+    href: "/services",
+    children: [
+      { label: "AI-ready website build", href: "/aeo-agency-abu-dhabi", note: "SEO and AEO" },
+      { label: "AI visibility retainer", href: "/ai-visibility-retainer-gcc", note: "Ongoing content and PR" },
+      { label: "Branding and GTM", href: "/services/branding-gtm", note: "Positioning and launch" },
+    ],
+  },
+  {
+    id: "03",
     label: "Products",
     href: "/products",
     children: [
-      { label: "Sourza", href: "/products/sourza", note: "B2B procurement" },
+      { label: "Cortex", href: "/cortex", note: "Free AI visibility snapshot" },
+      { label: "Sourza", href: "/products/sourza", note: "B2B procurement, in development" },
     ],
   },
-  { id: "05", label: "Use Cases", href: "/use-cases" },
-  { id: "06", label: "Resources", href: "/resources" },
-  { id: "07", label: "Contact", href: "/contact" },
+  { id: "04", label: "Resources", href: "/resources" },
+  { id: "05", label: "Contact", href: "/contact" },
 ];
 
 function isActive(pathname: string, item: NavItem) {
   if (item.href === "/") return pathname === "/";
   if (item.children) {
-    return pathname === item.href || pathname.startsWith("/products");
+    return pathname === item.href || item.children.some((c) => pathname === c.href || pathname.startsWith(c.href + "/"));
   }
   return pathname === item.href || pathname.startsWith(item.href + "/");
 }
@@ -42,7 +56,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [productsOpen, setProductsOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 16);
@@ -78,10 +92,15 @@ export default function Navbar() {
                 <div
                   key={item.id}
                   className="relative"
-                  onMouseEnter={() => setProductsOpen(true)}
-                  onMouseLeave={() => setProductsOpen(false)}
+                  onMouseEnter={() => setOpenMenu(item.id)}
+                  onMouseLeave={() => setOpenMenu(null)}
                 >
-                  <Link href={item.href} className="group relative flex items-center gap-1.5 py-1 text-xs transition-colors">
+                  <Link
+                    href={item.href}
+                    className="group relative flex items-center gap-1.5 py-1 text-xs transition-colors"
+                    aria-haspopup="true"
+                    aria-expanded={openMenu === item.id}
+                  >
                     <span className="font-mono text-[10px] text-slate-400 group-hover:text-tech-blue">{item.id}</span>
                     <span className={`font-mono text-[11px] font-medium tracking-wide uppercase ${active ? "text-tech-blue font-semibold" : "text-slate-700 group-hover:text-tech-blue"}`}>
                       {item.label}
@@ -89,12 +108,12 @@ export default function Navbar() {
                     {active && <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-tech-blue" />}
                   </Link>
                   <AnimatePresence>
-                    {productsOpen && (
+                    {openMenu === item.id && (
                       <motion.div
                         initial={{ opacity: 0, y: 6 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: 6 }}
-                        className="absolute left-0 top-full pt-3 w-56"
+                        className="absolute left-0 top-full pt-3 w-64 z-50"
                       >
                         <div className="border border-hairline bg-white shadow-lg">
                           {item.children.map((child) => (
@@ -102,6 +121,7 @@ export default function Navbar() {
                               key={child.href}
                               href={child.href}
                               className="block px-4 py-3 border-b border-hairline last:border-b-0 hover:bg-slate-50"
+                              onClick={() => setOpenMenu(null)}
                             >
                               <span className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-900">{child.label}</span>
                               {child.note && <span className="block font-sans text-xs text-slate-500 mt-0.5">{child.note}</span>}
@@ -127,7 +147,12 @@ export default function Navbar() {
         </nav>
 
         <div className="flex lg:hidden items-center gap-3">
-          <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-sm border border-hairline p-1 text-slate-900" aria-label="Toggle navigation menu" aria-expanded={mobileMenuOpen}>
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-sm border border-hairline p-1 text-slate-900"
+            aria-label="Toggle navigation menu"
+            aria-expanded={mobileMenuOpen}
+          >
             <motion.span animate={mobileMenuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} className="h-[1.5px] w-5 bg-slate-900 origin-center" />
             <motion.span animate={mobileMenuOpen ? { opacity: 0 } : { opacity: 1 }} className="h-[1.5px] w-5 bg-slate-900" />
             <motion.span animate={mobileMenuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} className="h-[1.5px] w-5 bg-slate-900 origin-center" />
@@ -137,18 +162,32 @@ export default function Navbar() {
 
       <AnimatePresence>
         {mobileMenuOpen && (
-          <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }} className="border-b border-hairline bg-white/95 px-6 py-6 backdrop-blur-md lg:hidden">
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            className="border-b border-hairline bg-white/95 px-6 py-6 backdrop-blur-md lg:hidden"
+          >
             <div className="flex flex-col space-y-3">
               {NAV_ITEMS.map((item) => (
                 <div key={item.id}>
-                  <Link href={item.href} onClick={() => setMobileMenuOpen(false)} className={`flex items-center justify-between py-2 border-b border-hairline/30 text-sm ${isActive(pathname, item) ? "text-tech-blue" : "text-slate-900"}`}>
+                  <Link
+                    href={item.href}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`flex items-center justify-between py-2 border-b border-hairline/30 text-sm ${isActive(pathname, item) ? "text-tech-blue" : "text-slate-900"}`}
+                  >
                     <span className="font-mono text-xs font-semibold uppercase tracking-wider">{item.label}</span>
                     <span className="font-mono text-xs text-slate-400">{item.id}</span>
                   </Link>
                   {item.children && (
                     <div className="pl-3 py-1">
                       {item.children.map((child) => (
-                        <Link key={child.href} href={child.href} onClick={() => setMobileMenuOpen(false)} className="block py-1.5 font-mono text-[11px] uppercase tracking-wider text-slate-600 hover:text-tech-blue">
+                        <Link
+                          key={child.href}
+                          href={child.href}
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="block py-1.5 font-mono text-[11px] uppercase tracking-wider text-slate-600 hover:text-tech-blue"
+                        >
                           {child.label}
                         </Link>
                       ))}

@@ -27,10 +27,12 @@ export default function Footer() {
             <p className="font-mono text-xs uppercase tracking-widest text-slate-500">Navigate</p>
             <ul className="mt-4 space-y-2 font-sans text-sm">
               <li><Link href="/about" className="hover:text-white transition-colors">About Sentiera</Link></li>
+              <li><Link href="/services" className="hover:text-white transition-colors">Services</Link></li>
+              <li><Link href="/services/branding-gtm" className="hover:text-white transition-colors">Branding and GTM</Link></li>
               <li><Link href="/products" className="hover:text-white transition-colors">Products</Link></li>
               <li><Link href="/products/sourza" className="hover:text-white transition-colors">Sourza</Link></li>
               <li><Link href="/cortex" className="hover:text-white transition-colors">Cortex</Link></li>
-              <li><Link href="/aeo-agency-abu-dhabi" className="hover:text-white transition-colors">AEO agency, Abu Dhabi</Link></li>
+              <li><Link href="/aeo-agency-abu-dhabi" className="hover:text-white transition-colors">AEO agency in Abu Dhabi and Dubai</Link></li>
               <li><Link href="/ai-visibility-retainer-gcc" className="hover:text-white transition-colors">AI visibility retainer</Link></li>
               <li><Link href="/use-cases" className="hover:text-white transition-colors">Use Cases</Link></li>
               <li><Link href="/resources" className="hover:text-white transition-colors">Resources</Link></li>

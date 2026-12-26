@@ -46,11 +46,11 @@ export default function Home() {
           </h2>
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 border border-slate-300">
             <Link href="/aeo-agency-abu-dhabi" className="group bg-white p-8 sm:p-12 border-b md:border-b-0 md:border-r border-slate-300 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue">
-              <h3 className="font-sans text-2xl font-bold text-slate-950">Clear website build</h3>
+              <h3 className="font-sans text-2xl font-bold text-slate-950">AI-ready website build</h3>
               <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
                 Your specifications sit in PDFs and thin pages. We give each service its own clear page, put the facts in plain text and answer the questions buyers ask. We also build custom AI assistants from your approved content.
               </p>
-              <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-tech-blue">How a clear website build works →</span>
+              <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-tech-blue">How an AI-ready website build works →</span>
             </Link>
             <Link href="/ai-visibility-retainer-gcc" className="group bg-white p-8 sm:p-12 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue">
               <h3 className="font-sans text-2xl font-bold text-slate-950">AI visibility retainer</h3>

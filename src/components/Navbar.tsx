@@ -16,17 +16,18 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   { id: "01", label: "Home", href: "/" },
   { id: "02", label: "About Sentiera", href: "/about" },
+  { id: "03", label: "Services", href: "/services" },
   {
-    id: "03",
+    id: "04",
     label: "Products",
     href: "/products",
     children: [
       { label: "Sourza", href: "/products/sourza", note: "B2B procurement" },
     ],
   },
-  { id: "04", label: "Use Cases", href: "/use-cases" },
-  { id: "05", label: "Resources", href: "/resources" },
-  { id: "06", label: "Contact", href: "/contact" },
+  { id: "05", label: "Use Cases", href: "/use-cases" },
+  { id: "06", label: "Resources", href: "/resources" },
+  { id: "07", label: "Contact", href: "/contact" },
 ];
 
 function isActive(pathname: string, item: NavItem) {

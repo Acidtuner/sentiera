@@ -4,11 +4,13 @@ import { resources } from "@/lib/resources";
 const SITE = "https://www.sentieratech.com";
 const GO_LIVE = "2026-12-08";
 const PREVIOUS = "2026-11-18";
+const COPY_V2 = "2026-12-26";
 
-// [path, lastModified, priority]. Entries not touched by the AEO pages keep their previous date.
 const staticRoutes: [string, string, number][] = [
-  ["", GO_LIVE, 1],
+  ["", COPY_V2, 1],
   ["/about", PREVIOUS, 0.7],
+  ["/services", COPY_V2, 0.8],
+  ["/services/branding-gtm", COPY_V2, 0.8],
   ["/products", PREVIOUS, 0.7],
   ["/products/sourza", PREVIOUS, 0.7],
   ["/cortex", GO_LIVE, 0.7],

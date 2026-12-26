@@ -111,15 +111,15 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p variants={itemVariants} className="mt-8 max-w-2xl font-sans text-lg sm:text-xl font-medium text-white leading-relaxed">
-            Traditional search is fading. We architect AI infrastructure and answer-engine optimisation so your enterprise is the entity ChatGPT, Gemini and Google AI recommend.
+            Your buyers are asking AI who to shortlist. Make sure it can explain what you do.
           </motion.p>
 
           <motion.div variants={itemVariants} className="mt-10 flex flex-col items-center gap-4">
             <Link href="/cortex" className="inline-flex items-center gap-2 bg-[#006aea] px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_30px_rgba(0,106,234,0.35)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_36px_rgba(0,106,234,0.5)]">
-              Get my free snapshot →
+              Get your free Cortex Snapshot →
             </Link>
             <Link href="/contact" className="font-mono text-xs uppercase tracking-wider text-white/75 hover:text-white">
-              Prefer to talk? Book a Complimentary Visibility Review.
+              Book your Complimentary Visibility Review
             </Link>
           </motion.div>
         </motion.div>

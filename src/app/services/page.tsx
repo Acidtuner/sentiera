@@ -54,7 +54,7 @@ export default function Services() {
               <div className="px-5 py-3 border-t sm:border-t-0 sm:border-l border-slate-200">Start here</div>
             </div>
             {[
-              ["Search engines and AI assistants miss what you do, or get it wrong.", "Search and AI visibility: clear website build"],
+              ["Search engines and AI assistants miss what you do, or get it wrong.", "Search and AI visibility: AI-ready website build"],
               ["Your website was right last year. It is out of date now.", "Search and AI visibility: AI visibility retainer"],
               ["You are launching or repositioning, and the message is not settled.", "Branding and GTM"],
               ["Your website, sales deck and brochures each tell a different story.", "Branding and GTM"],
@@ -80,7 +80,7 @@ export default function Services() {
 
           <div className="mt-10 space-y-8">
             <div>
-              <h3 className="font-sans text-xl font-bold text-slate-950">Clear website build</h3>
+              <h3 className="font-sans text-xl font-bold text-slate-950">AI-ready website build</h3>
               <p className="mt-3 font-sans text-base text-slate-700 leading-relaxed">
                 We fix the site first. Each service gets one page that states who you are, where you operate and what you offer. We add semantic HTML and structured data that match the visible page.
               </p>
@@ -168,8 +168,8 @@ export default function Services() {
           <h2 className="font-sans text-3xl sm:text-4xl font-bold tracking-tight-heading text-slate-950">Frequently asked questions</h2>
           <dl className="mt-8 space-y-6">
             {[
-              ["What services does Sentiera Technologies offer?", "Two groups of services. Search and AI visibility covers SEO, AEO, clear website builds and AI visibility retainers. Branding and GTM covers positioning, buyer messaging, visual identity, websites and launch campaigns."],
-              ["How much do your services cost?", "AEO retainers start at AED 4,500 per month. We price clear website builds and branding and GTM work by proposal, because the scope sets the fee. We confirm every fee in writing before work starts."],
+              ["What services does Sentiera Technologies offer?", "Two groups of services. Search and AI visibility covers SEO, AEO, AI-ready website builds and AI visibility retainers. Branding and GTM covers positioning, buyer messaging, visual identity, websites and launch campaigns."],
+              ["How much do your services cost?", "AEO retainers start at AED 4,500 per month. We price AI-ready website builds and branding and GTM work by proposal, because the scope sets the fee. We confirm every fee in writing before work starts."],
               ["Which service should we start with?", "If your message is settled but search engines and AI assistants miss it, start with search and AI visibility. If your own team describes the business in different ways, start with branding and GTM. If you are not sure, book the 45-minute Complimentary Visibility Review and we will tell you."],
               ["What does the Complimentary Visibility Review cover?", "Your website, search and AI answers. In 45 minutes, we show you how search and AI answers describe your business, and what to fix first. Every Review includes an AI answer check. Social sentiment is not assessed."],
               ["Do you guarantee rankings or AI recommendations?", "No. No agency controls another company’s search engine or AI assistant. We make your facts clear, consistent and easy to read. Walk away from anyone who promises more."],

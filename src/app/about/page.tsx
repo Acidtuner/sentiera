@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Sentiera Technologies | AI-native digital marketing",
+  title: "About — AI-native digital marketing",
   description:
     "Who we are and how we work. We find what buyers, search engines and AI assistants get wrong about your business, then fix it. Led by Jayakumar Attoor.",
   alternates: { canonical: "/about" },

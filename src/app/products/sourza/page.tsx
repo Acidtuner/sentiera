@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Sourza: B2B procurement, in development | Sentiera",
+  title: "Sourza: B2B procurement, in development",
   description: "Sourza is a B2B procurement marketplace, in development, to connect industrial manufacturers with enterprise buyers in the GCC.",
   alternates: { canonical: "/products/sourza" },
   openGraph: {

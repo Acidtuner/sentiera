@@ -3,12 +3,12 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "SEO, AEO, branding and GTM services | Sentiera Technologies",
+  title: "SEO, AEO, branding and GTM services",
   description:
     "SEO, AEO, branding and go-to-market services that make your business clear to buyers and AI assistants. AEO retainers start at AED 4,500 per month.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Services | Sentiera Technologies",
+    title: "Services",
     description:
       "SEO, AEO, branding and go-to-market services that make your business clear to buyers and AI assistants.",
   },
@@ -65,6 +65,9 @@ export default function Services() {
               </div>
             ))}
           </div>
+          <p className="mt-6 font-sans text-sm text-slate-600">
+            Not sure which problem is yours? <Link href="/use-cases" className="text-tech-blue hover:underline">See B2B use cases →</Link>
+          </p>
         </div>
       </section>
 

@@ -200,7 +200,7 @@ export default function Terminal() {
                 sentiera
               </span>
               <span className="font-mono text-xs text-slate-500">
-                / AI Venture Studio &amp; Digital Agency
+                / AI-Native Digital Marketing &amp; Products
               </span>
             </div>
             <div className="font-mono text-[10px] uppercase text-slate-500 tracking-wider">

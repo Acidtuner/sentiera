@@ -1,8 +1,7 @@
-[[eyebrow|AI visibility retainer]]
 # Stay on the AI shortlist, month after month
 [[subhead|Ongoing AI visibility for GCC B2B brands]]
 
-An AI visibility retainer for B2B companies in the GCC is an ongoing engagement, after the first site build, that keeps a brand's public pages and the coverage around it current so ChatGPT, Gemini and Google AI have clear, up-to-date facts to draw on. At Sentiera Technologies Limited, based in Masdar City Free Zone, Abu Dhabi, that retainer is ongoing structured content, high-fidelity video and authoritative digital PR. It follows a project build that reworks the site so AI systems can read and cite it, and it does not guarantee that an assistant will name or recommend the brand. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore.
+An AI visibility retainer for B2B companies in the GCC is an ongoing engagement, after the first site build, that keeps a brand's public pages and the coverage around it current so ChatGPT, Gemini and Google AI have clear, up-to-date facts to draw on. At Sentiera Technologies Limited, based in Masdar City Free Zone, Abu Dhabi, that retainer is ongoing structured content, high-fidelity video and authoritative digital PR. It follows a project build that reworks the site so AI systems can read and cite it, and it does not guarantee that an assistant will name or recommend the brand.
 
 [[button-primary|Book a Complimentary Visibility Review|/contact]]
 [[button-secondary|Get a free Cortex snapshot|/cortex]]
@@ -11,7 +10,7 @@ An AI visibility retainer for B2B companies in the GCC is an ongoing engagement,
 
 There are two engagement types for this work.
 
-The **project build**, called AI infrastructure and readiness, reworks your site's content so AI systems can read and cite it: one clear page per service, plain statements of who you are, where you operate and what you offer, and answers to the questions your buyers actually ask. It also covers semantic HTML, FAQ schema and entity-rich content, and custom agents and intent workflows where they are needed.
+The **AI-ready website build** reworks your site's content so AI systems can read and cite it: one clear page per service, plain statements of who you are, where you operate and what you offer, and answers to the questions your buyers actually ask. It also covers semantic HTML, FAQ schema and entity-rich content, and custom agents and intent workflows where they are needed.
 
 The **AI visibility retainer** is what comes after that first build. It is continuous structured content, high-fidelity video and authoritative digital PR that feeds answer engines. Put simply, it is the work that keeps a GCC brand on the shortlist after the first build, so what is said about you on your own site and elsewhere stays current.
 
@@ -40,11 +39,11 @@ Related reading: [Why doesn't ChatGPT mention my company?](/resources/why-chatgp
 
 ### Do you offer an AI visibility retainer for B2B companies in the GCC?
 
-Yes. After the first build, Sentiera's AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. Strategy is led from Abu Dhabi; engineering and production are delivered from Bangalore. It does not guarantee mentions, citations or leads.
+Yes. After the first build, Sentiera's AI visibility retainer is ongoing structured content, high-fidelity video and authoritative digital PR, so what is said about a GCC brand on its own site and elsewhere stays current. It does not guarantee mentions, citations or leads.
 
 ### What is the difference between the project build and the retainer?
 
-The project build reworks your site so AI systems can read and cite it — clear service pages and plain answers to buyer questions. The retainer is the ongoing work after that: content, video and digital PR that keeps those facts and the coverage around them current. If the site itself is unclear, the build usually comes first.
+The AI-ready website build reworks your site so AI systems can read and cite it: clear service pages and plain answers to buyer questions. The retainer is the ongoing work after that: content, video and digital PR that keeps those facts and the coverage around them current. If the site itself is unclear, the build usually comes first.
 
 ### How should I measure whether an AI visibility retainer is working?
 

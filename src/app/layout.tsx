@@ -23,6 +23,9 @@ const geistMono = localFont({
 const META_PIXEL_ID = "1111758175170543";
 const GTM_ID = "GTM-N5HXDN3L";
 
+const POSITIONING =
+  "Sentiera Technologies is an AI-native digital marketing services company that also builds and deploys technology products. SEO, AEO, websites and creative.";
+
 export const viewport: Viewport = {
   themeColor: "#0066FF",
   width: "device-width",
@@ -36,8 +39,7 @@ export const metadata: Metadata = {
     default: "The intelligence pathway | Sentiera Technologies Limited",
     template: "%s | Sentiera Technologies",
   },
-  description:
-    "Sentiera Technologies Limited is a Masdar City AI venture studio. Proprietary AI infrastructure and AI visibility for GCC enterprises.",
+  description: POSITIONING,
   keywords: [
     "Sentiera",
     "SEO Abu Dhabi",
@@ -59,7 +61,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     title: "The intelligence pathway | Sentiera Technologies Limited",
-    description: "Sentiera Technologies Limited is a Masdar City AI venture studio. Proprietary AI infrastructure and AI visibility for GCC enterprises.",
+    description: POSITIONING,
     url: "https://www.sentieratech.com",
     siteName: "Sentiera Technologies",
     locale: "en_US",
@@ -69,7 +71,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "The intelligence pathway | Sentiera Technologies Limited",
-    description: "Sentiera Technologies Limited is a Masdar City AI venture studio. Proprietary AI infrastructure and AI visibility for GCC enterprises.",
+    description: POSITIONING,
     images: ["/sentiera-logo.png"],
   },
 };

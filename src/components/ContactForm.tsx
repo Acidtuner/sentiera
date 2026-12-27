@@ -45,7 +45,7 @@ export default function ContactForm() {
   if (status === "success") {
     return (
       <div className="mt-12 p-8 border border-emerald-500/30 bg-emerald-50 text-emerald-800">
-        <p className="font-semibold">Thank you. We&apos;ll be in touch soon.</p>
+        <p className="font-semibold">Thank you. We'll be in touch soon.</p>
       </div>
     );
   }
@@ -96,13 +96,15 @@ export default function ContactForm() {
         </div>
       </div>
       <div>
-        <label className="block font-mono text-xs uppercase tracking-wide text-slate-600 mb-1">Engagement of interest</label>
+        <label className="block font-mono text-xs uppercase tracking-wide text-slate-600 mb-1">What would you like to discuss?</label>
         <select name="engagement" required value={form.engagement} onChange={handleChange} className="w-full border border-hairline px-4 py-3 font-sans text-sm focus:border-tech-blue focus:outline-none bg-white">
           <option value="">Select...</option>
-          <option value="Visibility Review">Visibility Review</option>
-          <option value="Partnership Retainer">Partnership Retainer</option>
-          <option value="AI Integration Programme">AI Integration Programme</option>
-          <option value="Events and Campaigns">Events and Campaigns</option>
+          <option value="Complimentary Visibility Review">Complimentary Visibility Review</option>
+          <option value="AI-ready website build">AI-ready website build</option>
+          <option value="AI visibility retainer">AI visibility retainer</option>
+          <option value="Branding and GTM">Branding and GTM</option>
+          <option value="Cortex">Cortex</option>
+          <option value="Sourza">Sourza</option>
           <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>

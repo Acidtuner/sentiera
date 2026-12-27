@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "Cortex: AEO Visibility Snapshot | Sentiera Technologies",
+  title: "Cortex: AEO Visibility Snapshot",
   description:
     "A free snapshot of how ready your brand is for AI-assisted search, and where to improve. From Sentiera Technologies, Dubai and Abu Dhabi.",
   alternates: { canonical: "/cortex" },
   openGraph: {
-    title: "Cortex: AEO Visibility Snapshot | Sentiera Technologies",
+    title: "Cortex: AEO Visibility Snapshot",
     description:
       "A free snapshot of how ready your brand is for AI-assisted search, and where to improve. From Sentiera Technologies, Dubai and Abu Dhabi.",
     url: "/cortex",

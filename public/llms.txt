@@ -1,25 +1,28 @@
-# Sentiera Technologies Limited
+# Sentiera Technologies
 
-> Masdar City AI venture studio. We build proprietary AI infrastructure and help GCC enterprises stay visible in AI answers. Strategy in Abu Dhabi. Engineering in Bangalore.
+> Sentiera Technologies is an AI-native digital marketing services company that also builds and deploys technology products. We run SEO and answer-engine optimisation (AEO), and build websites and creative work. Our products are Cortex, a free AI visibility snapshot, and Sourza, a B2B procurement marketplace in development. We work with businesses across Dubai, Abu Dhabi and the wider GCC.
 
+Legal name: Sentiera Technologies Limited
 Canonical site: https://www.sentieratech.com
-
-## Products
-
-- [Cortex](https://www.sentieratech.com/cortex): AI visibility diagnostic. Enter a company URL and a target keyword.
-- [Free AI visibility checker: what Cortex measures](https://www.sentieratech.com/free-ai-visibility-checker): What the free Cortex snapshot does and does not measure. It is free and runs on xAI's model only.
-- [Sourza](https://www.sentieratech.com/products/sourza): Autonomous B2B procurement marketplace connecting industrial manufacturing with GCC enterprise buyers.
 
 ## Services
 
-- [AEO agency in Abu Dhabi and the UAE](https://www.sentieratech.com/aeo-agency-abu-dhabi): Answer-engine optimisation and AI-visibility work from Masdar City, Abu Dhabi: project builds, an AI visibility retainer and a free Cortex snapshot.
-- [AI visibility retainer for B2B companies in the GCC](https://www.sentieratech.com/ai-visibility-retainer-gcc): Ongoing structured content, high-fidelity video and authoritative digital PR after the first site build.
-- [B2B Use Cases](https://www.sentieratech.com/use-cases): Six B2B buyer situations across AEO and AI visibility, custom AI agents, websites, performance marketing, trade-show campaigns, and technical content.
+- [Services](https://www.sentieratech.com/services): Search and AI visibility (SEO and AEO), and branding and go-to-market (GTM) services.
+- [Branding and GTM strategy and execution](https://www.sentieratech.com/services/branding-gtm): Brand positioning, buyer messaging, visual identity, web presence, and launch and demand work. Scoped by proposal.
+- [AEO agency in Abu Dhabi and Dubai](https://www.sentieratech.com/aeo-agency-abu-dhabi): Answer-engine optimisation (AEO), the work of making a business's facts easy for AI answer tools to read and use. Starts with an AI-ready website build.
+- [AI visibility retainer for B2B companies in the GCC](https://www.sentieratech.com/ai-visibility-retainer-gcc): Content, video and digital PR that keep a business's public facts current after the first build. AEO retainers start at AED 4,500 per month.
+- [B2B use cases](https://www.sentieratech.com/use-cases): Six B2B problems across AEO, custom AI assistants, websites, paid campaigns, trade shows and technical content.
+
+## Products
+
+- [Cortex](https://www.sentieratech.com/cortex): Free snapshot of how clearly a website states who a business is and what it offers. Enter a website and an optional buyer topic.
+- [Free AI visibility checker: what Cortex measures](https://www.sentieratech.com/free-ai-visibility-checker): What the free Cortex Snapshot does and does not measure. It runs on xAI's model only.
+- [Sourza](https://www.sentieratech.com/products/sourza): B2B procurement marketplace for the GCC, in development. Its AI engine is in development.
 
 ## Company
 
-- [About](https://www.sentieratech.com/about): Vision, mission, hybrid model, founder note.
-- [Contact](https://www.sentieratech.com/contact): Book a 45-minute visibility review. hello@sentieratech.com
+- [About](https://www.sentieratech.com/about): Vision, mission, how we work and a note from the founder.
+- [Contact](https://www.sentieratech.com/contact): Book a 45-minute Complimentary Visibility Review. hello@sentieratech.com
 
 ## Resources
 

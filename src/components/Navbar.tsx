@@ -77,14 +77,14 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
-        <Link href="/" className="group flex items-center gap-3 transition-opacity hover:opacity-90" aria-label="Sentiera Home">
+        <Link href="/" className="group flex items-center gap-3 transition-opacity hover:opacity-90" aria-label="Sentiera Technologies Home">
           <Image src="/sentiera-logo.png" alt="Sentiera" width={124} height={32} priority className="h-6 w-auto object-contain sm:h-7" />
           <div className="hidden items-center border-l border-hairline pl-4 md:flex">
-            <span className="font-mono text-[10px] font-medium uppercase tracking-wide-tag text-slate-600">The intelligence pathway</span>
+            <span className="font-mono text-[10px] font-medium uppercase tracking-wide-tag text-slate-600" aria-hidden="true">The intelligence pathway</span>
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Primary" className="hidden lg:flex items-center gap-7">
           {NAV_ITEMS.map((item) => {
             const active = isActive(pathname, item);
             if (item.children) {
@@ -168,7 +168,7 @@ export default function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             className="border-b border-hairline bg-white/95 px-6 py-6 backdrop-blur-md lg:hidden"
           >
-            <div className="flex flex-col space-y-3">
+            <nav aria-label="Mobile" className="flex flex-col space-y-3">
               {NAV_ITEMS.map((item) => (
                 <div key={item.id}>
                   <Link
@@ -195,7 +195,7 @@ export default function Navbar() {
                   )}
                 </div>
               ))}
-            </div>
+            </nav>
           </motion.div>
         )}
       </AnimatePresence>

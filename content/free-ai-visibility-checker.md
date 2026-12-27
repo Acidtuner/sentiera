@@ -1,4 +1,3 @@
-[[eyebrow|Sentiera Cortex]]
 # A free tool to check if your website shows up in AI answers
 
 Cortex is Sentiera Technologies' free AI-visibility snapshot: you enter a website, and a buyer topic if you want one, and you receive a readiness summary of how clearly your public pages state who you are and what you offer, plus a separate note on whether a live check mentioned your brand or URL. The snapshot arrives on screen and by email, usually within a minute if the site can be read. The free check runs on xAI's model only, so it is not a view of ChatGPT, Gemini or other services, and it does not guarantee rankings, citations or leads. Cortex is a diagnostic indicator, not a multi-engine tracker.
@@ -19,8 +18,8 @@ You receive:
 
 Two results are shown separately, so they are not blended into one score:
 
-- **Website readiness** — how clearly the public pages state who you are and what you offer.
-- **Observed mention** — whether a live check mentioned the brand or URL.
+- **Website readiness (primary):** how clearly the public pages state who you are and what you offer.
+- **Observed mention (optional bonus):** whether a live check mentioned the brand or URL.
 
 That split matters. A site can be clearly written and still not be named in an assistant's answer, and an answer can name a brand while getting the offer wrong. We set out the difference between cited, mentioned and recommended in [Cited isn't recommended: what to measure in AI search](/resources/measure-ai-visibility).
 
@@ -30,7 +29,7 @@ The example above is labelled as an example, not a client result.
 
 ## What Cortex does not measure
 
-The free check is not a view of ChatGPT, Gemini, Perplexity, Google AI Overviews or Google AI Mode. It runs on xAI's model only. Gemini and Claude are expected with the paid version.
+The free check is not a view of ChatGPT, Gemini, Perplexity, Google AI Overviews or Google AI Mode. It runs on xAI's model only.
 
 Cortex does not:
 
@@ -68,7 +67,7 @@ Yes. The Cortex Snapshot is free. A Complimentary Visibility Review is a separat
 
 ### Does the free check include ChatGPT or Google AI Overviews?
 
-No. The free check runs on xAI's model only. Gemini and Claude are expected with the paid version. If you need those other services, ask them your buyer questions directly, more than once, and treat each service separately.
+No. The free check runs on xAI's model only. If you need those other services, ask them your buyer questions directly, more than once, and treat each service separately.
 
 ### Does Cortex require an account?
 

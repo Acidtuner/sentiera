@@ -20,7 +20,7 @@ export default function Contact() {
             <span>Contact</span>
           </div>
           <h1 className="font-sans text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight-heading text-slate-950">Book your Complimentary Visibility Review</h1>
-          <p className="mt-4 font-sans text-lg text-slate-700 max-w-xl mx-auto">Share a few details about your business and we'll be in touch to find a time that suits you, in person or online.</p>
+          <p className="mt-4 font-sans text-lg text-slate-700 max-w-xl mx-auto">Share a few details about your business and we&apos;ll be in touch to find a time that suits you, in person or online.</p>
         </div>
       </section>
 

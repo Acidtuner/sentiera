@@ -61,7 +61,7 @@
           "name": "Does the free check include ChatGPT or Google AI Overviews?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The free check runs on xAI's model only. Gemini and Claude are expected with the paid version. If you need those other services, ask them your buyer questions directly, more than once, and treat each service separately."
+            "text": "No. The free check runs on xAI's model only. If you need those other services, ask them your buyer questions directly, more than once, and treat each service separately."
           }
         },
         {

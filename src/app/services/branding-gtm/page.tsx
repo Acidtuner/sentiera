@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Branding and GTM strategy and execution | Sentiera",
+  title: "Branding and GTM strategy and execution",
   description:
     "Positioning, buyer messaging, visual identity, website and launch, built as one job. Clear to buyers and to AI search. Scoped and priced by proposal.",
   alternates: { canonical: "/services/branding-gtm" },

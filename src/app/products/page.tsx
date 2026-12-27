@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Our products: Cortex and Sourza | Sentiera Technologies",
+  title: "Our products: Cortex and Sourza",
   description: "Cortex checks how clearly your website states what you do, free. Sourza, a B2B procurement marketplace for the GCC, is in development.",
   alternates: { canonical: "/products" },
   openGraph: {

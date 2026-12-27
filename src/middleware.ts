@@ -7,19 +7,29 @@ const HOMEPAGE_MARKDOWN = `# Sentiera Technologies Limited
 
 Be the business AI recommends.
 
-Traditional search is fading. We architect AI infrastructure and answer-engine optimisation so your enterprise is the entity ChatGPT, Gemini and Google AI recommend.
+Your buyers are asking AI who to shortlist. Make sure it can explain what you do.
 
-Masdar City, Abu Dhabi, UAE.
+Sentiera Technologies is an AI-native digital marketing services company that also builds and deploys technology products. We run SEO and answer-engine optimisation (AEO), and build websites and creative work. Our products are Cortex, a free AI visibility snapshot, and Sourza, a B2B procurement marketplace in development.
+
+Nobody controls what an AI assistant says. We control how clearly your business is stated.
 
 ## Start here
 
-- [Get a free Cortex snapshot](https://www.sentieratech.com/cortex)
-- [Book a Complimentary Visibility Review](https://www.sentieratech.com/contact)
+- [Get your free Cortex Snapshot](https://www.sentieratech.com/cortex)
+- [Book your Complimentary Visibility Review](https://www.sentieratech.com/contact)
+
+## Services
+
+- [Services](https://www.sentieratech.com/services): Search and AI visibility, and branding and go-to-market.
+- [AEO agency in Abu Dhabi and Dubai](https://www.sentieratech.com/aeo-agency-abu-dhabi): AI-ready website build.
+- [AI visibility retainer](https://www.sentieratech.com/ai-visibility-retainer-gcc): Ongoing content, video and digital PR.
+- [Branding and GTM](https://www.sentieratech.com/services/branding-gtm): Positioning, messaging, identity and launch.
+- [B2B use cases](https://www.sentieratech.com/use-cases): Six problems we fix.
 
 ## Products
 
 - [Cortex](https://www.sentieratech.com/cortex): a free snapshot of how clearly your public pages state who you are and what you offer.
-- [Sourza](https://www.sentieratech.com/products/sourza): an autonomous B2B procurement marketplace connecting industrial manufacturing with GCC enterprise buyers.
+- [Sourza](https://www.sentieratech.com/products/sourza): a B2B procurement marketplace for the GCC, in development.
 
 ## Company
 

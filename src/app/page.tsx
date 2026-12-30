@@ -18,6 +18,27 @@ const latestCarouselArticles = resources
     imageAlt,
   }));
 
+const HOME_USE_CASES = [
+  {
+    number: "01",
+    title: "Missing from the shortlist",
+    text: "Specs sit in PDFs. Search and AI assistants never see them.",
+    href: "/use-cases#use-case-01",
+  },
+  {
+    number: "05",
+    title: "Trade-show enquiries that go quiet",
+    text: "The stand works for three days. Follow-up does not.",
+    href: "/use-cases#use-case-05",
+  },
+  {
+    number: "02",
+    title: "The same question, for the tenth time",
+    text: "Engineers answer it. An assistant on approved content can.",
+    href: "/use-cases#use-case-02",
+  },
+];
+
 export const metadata: Metadata = {
   title: "SEO, AEO and websites in Dubai and Abu Dhabi | Sentiera",
   description:
@@ -59,14 +80,44 @@ export default function Home() {
               </p>
               <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-tech-blue">About the retainer →</span>
             </Link>
-            <Link href="/use-cases" className="group md:col-span-2 bg-white p-8 sm:p-12 border-t border-slate-300 hover:bg-slate-50/80 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-tech-blue flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-              <div className="max-w-3xl">
-                <h3 className="font-sans text-2xl font-bold text-slate-950">B2B use cases</h3>
-                <p className="mt-4 font-sans text-base text-slate-700 leading-relaxed">
-                  Specifications buried in PDFs. Trade-show enquiries that go quiet. Engineers answering the same question for the tenth time. See the problems we fix, what we produce and how we track progress.
-                </p>
-              </div>
-              <span className="shrink-0 font-mono text-xs uppercase tracking-wider text-tech-blue">See the use cases →</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden bg-slate-950 text-white py-20 sm:py-28 border-b border-slate-800">
+        <div className="relative z-10 mx-auto max-w-6xl px-6 lg:px-8">
+          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest-tag text-tech-blue font-semibold mb-4">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span>Use cases</span>
+          </div>
+          <h2 className="font-sans text-4xl sm:text-5xl font-bold tracking-tight-heading max-w-3xl">
+            Six B2B problems. Here is how we fix them.
+          </h2>
+          <p className="mt-4 max-w-2xl font-sans text-base text-slate-200">
+            See the problem, what we produce and how we track progress.
+          </p>
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+            {HOME_USE_CASES.map((item) => (
+              <Link
+                key={item.number}
+                href={item.href}
+                className="group border border-white/15 bg-slate-950/90 p-8 hover:border-tech-blue/40 transition-colors"
+              >
+                <span className="font-mono text-[10px] uppercase tracking-wider text-tech-blue">{item.number}</span>
+                <h3 className="mt-4 font-sans text-xl font-bold">{item.title}</h3>
+                <p className="mt-3 font-sans text-sm text-slate-200 leading-relaxed">{item.text}</p>
+                <span className="mt-6 inline-block font-mono text-xs uppercase tracking-wider text-white group-hover:text-tech-blue">
+                  See this use case →
+                </span>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-10">
+            <Link
+              href="/use-cases"
+              className="inline-flex items-center gap-2 rounded-sm bg-tech-blue px-8 py-4 font-mono text-xs font-semibold uppercase tracking-wider text-white shadow-tech-button transition-all duration-200 hover:bg-tech-blue-600"
+            >
+              See all six use cases →
             </Link>
           </div>
         </div>
